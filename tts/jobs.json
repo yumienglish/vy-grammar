@@ -37,15 +37,39 @@
    "text": "She is a teacher."
   },
   {
-   "f": "c007.mp3",
+   "f": "c485.mp3",
    "voice": "chris",
    "vid": "iP95p4xoKVk53GoZ742B",
-   "text": "I'm. You're. She's. They're. We're."
+   "text": "I'm."
   },
   {
-   "f": "c008.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c486.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "You're."
+  },
+  {
+   "f": "c487.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "She's."
+  },
+  {
+   "f": "c488.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "They're."
+  },
+  {
+   "f": "c489.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "We're."
+  },
+  {
+   "f": "c490.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "We are students."
   },
   {
@@ -55,9 +79,9 @@
    "text": "That is my brother."
   },
   {
-   "f": "c010.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c491.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I am Vy. I am fourteen. My friends are nice."
   },
   {
@@ -85,7 +109,7 @@
    "text": "My mother is a chef."
   },
   {
-   "f": "c015.mp3",
+   "f": "c015b.mp3",
    "voice": "laura",
    "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I am Vy and I am a student."
@@ -151,10 +175,34 @@
    "text": "Yes, he is."
   },
   {
-   "f": "c026.mp3",
+   "f": "c492.mp3",
    "voice": "chris",
    "vid": "iP95p4xoKVk53GoZ742B",
-   "text": "Japanese. French. Chinese. American. Italian."
+   "text": "Japanese."
+  },
+  {
+   "f": "c493.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "French."
+  },
+  {
+   "f": "c494.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "Chinese."
+  },
+  {
+   "f": "c495.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "American."
+  },
+  {
+   "f": "c496.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "Italian."
   },
   {
    "f": "c027.mp3",
@@ -181,13 +229,13 @@
    "text": "Is he American?"
   },
   {
-   "f": "c031.mp3",
+   "f": "c031b.mp3",
    "voice": "matilda",
    "vid": "XrExE9yKIg1WjnnlVkGX",
    "text": "Are you from Japan? No, I'm not. I'm from Korea. I'm Korean."
   },
   {
-   "f": "c032.mp3",
+   "f": "c032b.mp3",
    "voice": "laura",
    "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "They aren't French."
@@ -229,9 +277,9 @@
    "text": "What's your name?"
   },
   {
-   "f": "c039.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c497.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "My name's Vy."
   },
   {
@@ -247,10 +295,34 @@
    "text": "Our teacher is Ms Hoa."
   },
   {
-   "f": "c042.mp3",
+   "f": "c498.mp3",
    "voice": "bella",
    "vid": "hpp4J3VqNfWAUOO0d1Us",
-   "text": "My. Her. Their. Our. His."
+   "text": "My."
+  },
+  {
+   "f": "c499.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Her."
+  },
+  {
+   "f": "c500.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Their."
+  },
+  {
+   "f": "c501.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Our."
+  },
+  {
+   "f": "c502.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "His."
   },
   {
    "f": "c043.mp3",
@@ -325,13 +397,37 @@
    "text": "It's an umbrella."
   },
   {
-   "f": "c055.mp3",
+   "f": "c503.mp3",
    "voice": "bella",
    "vid": "hpp4J3VqNfWAUOO0d1Us",
-   "text": "Boxes. Watches. Cities. Children. Phones."
+   "text": "Boxes."
   },
   {
-   "f": "c056.mp3",
+   "f": "c504.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Watches."
+  },
+  {
+   "f": "c505.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Cities."
+  },
+  {
+   "f": "c506.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Children."
+  },
+  {
+   "f": "c507.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Phones."
+  },
+  {
+   "f": "c056b.mp3",
    "voice": "sarah",
    "vid": "EXAVITQu4vr4xnSDxMaL",
    "text": "What's this? It's an apple."
@@ -367,7 +463,7 @@
    "text": "This is an umbrella."
   },
   {
-   "f": "c062.mp3",
+   "f": "c062b.mp3",
    "voice": "eric",
    "vid": "cjVigY5qzO86Huf0OWal",
    "text": "Are those Tom's shoes? No, they aren't. His shoes are here."
@@ -469,10 +565,34 @@
    "text": "The ball is under the table."
   },
   {
-   "f": "c079.mp3",
+   "f": "c508.mp3",
    "voice": "eric",
    "vid": "cjVigY5qzO86Huf0OWal",
-   "text": "In. On. Under. Behind. Next to."
+   "text": "In."
+  },
+  {
+   "f": "c509.mp3",
+   "voice": "eric",
+   "vid": "cjVigY5qzO86Huf0OWal",
+   "text": "On."
+  },
+  {
+   "f": "c510.mp3",
+   "voice": "eric",
+   "vid": "cjVigY5qzO86Huf0OWal",
+   "text": "Under."
+  },
+  {
+   "f": "c511.mp3",
+   "voice": "eric",
+   "vid": "cjVigY5qzO86Huf0OWal",
+   "text": "Behind."
+  },
+  {
+   "f": "c512.mp3",
+   "voice": "eric",
+   "vid": "cjVigY5qzO86Huf0OWal",
+   "text": "Next to."
   },
   {
    "f": "c080.mp3",
@@ -529,9 +649,9 @@
    "text": "They are on her desk, next to her laptop."
   },
   {
-   "f": "c089.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c513.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I get up at 6."
   },
   {
@@ -541,9 +661,9 @@
    "text": "We go to school by bus."
   },
   {
-   "f": "c091.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c514.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "We don't watch TV in the morning."
   },
   {
@@ -553,9 +673,9 @@
    "text": "Do you play football?"
   },
   {
-   "f": "c093.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c515b.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "Yes, I do. No, I don't."
   },
   {
@@ -583,10 +703,34 @@
    "text": "No, I don't."
   },
   {
-   "f": "c098.mp3",
+   "f": "c516.mp3",
    "voice": "bella",
    "vid": "hpp4J3VqNfWAUOO0d1Us",
-   "text": "Get up. Have breakfast. Go to school. Do homework. Watch TV."
+   "text": "Get up."
+  },
+  {
+   "f": "c517.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Have breakfast."
+  },
+  {
+   "f": "c518.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Go to school."
+  },
+  {
+   "f": "c519.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Do homework."
+  },
+  {
+   "f": "c520.mp3",
+   "voice": "bella",
+   "vid": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "Watch TV."
   },
   {
    "f": "c099.mp3",
@@ -595,9 +739,9 @@
    "text": "We get up at 6. We don't walk to school. We go by bus."
   },
   {
-   "f": "c100.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c521.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "I don't watch TV after dinner."
   },
   {
@@ -619,7 +763,7 @@
    "text": "We do homework in the evening."
   },
   {
-   "f": "c104.mp3",
+   "f": "c104b.mp3",
    "voice": "matilda",
    "vid": "XrExE9yKIg1WjnnlVkGX",
    "text": "Do you play football? Yes, I do."
@@ -649,9 +793,9 @@
    "text": "We love dancing."
   },
   {
-   "f": "c109.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c522.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "I don't like cooking."
   },
   {
@@ -661,16 +805,40 @@
    "text": "Do you like reading?"
   },
   {
-   "f": "c111.mp3",
+   "f": "c111b.mp3",
    "voice": "laura",
    "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "Yes, I do."
   },
   {
-   "f": "c112.mp3",
+   "f": "c523.mp3",
    "voice": "matilda",
    "vid": "XrExE9yKIg1WjnnlVkGX",
-   "text": "Swimming. Dancing. Reading. Running. Riding."
+   "text": "Swimming."
+  },
+  {
+   "f": "c524.mp3",
+   "voice": "matilda",
+   "vid": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Dancing."
+  },
+  {
+   "f": "c525.mp3",
+   "voice": "matilda",
+   "vid": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Reading."
+  },
+  {
+   "f": "c526.mp3",
+   "voice": "matilda",
+   "vid": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Running."
+  },
+  {
+   "f": "c527.mp3",
+   "voice": "matilda",
+   "vid": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Riding."
   },
   {
    "f": "c113.mp3",
@@ -685,15 +853,15 @@
    "text": "Do you like cooking?"
   },
   {
-   "f": "c115.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c528.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "We hate getting up early."
   },
   {
-   "f": "c116.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c529.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I love reading and I like drawing. I don't like running."
   },
   {
@@ -745,9 +913,9 @@
    "text": "What time do you get up?"
   },
   {
-   "f": "c125.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c530.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "I get up at half past six."
   },
   {
@@ -763,10 +931,28 @@
    "text": "We have dinner at 7 o'clock."
   },
   {
-   "f": "c128.mp3",
+   "f": "c531.mp3",
    "voice": "chris",
    "vid": "iP95p4xoKVk53GoZ742B",
-   "text": "Seven o'clock. Half past seven. Quarter past seven. Quarter to eight."
+   "text": "Seven o'clock."
+  },
+  {
+   "f": "c532.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "Half past seven."
+  },
+  {
+   "f": "c533.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "Quarter past seven."
+  },
+  {
+   "f": "c534.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "Quarter to eight."
   },
   {
    "f": "c129.mp3",
@@ -775,9 +961,9 @@
    "text": "I don't go to school on Sunday."
   },
   {
-   "f": "c130.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c535.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I get up at six."
   },
   {
@@ -817,9 +1003,9 @@
    "text": "What time do you get up? I get up at 6 o'clock."
   },
   {
-   "f": "c137.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c536.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "On Sundays my friends and I like swimming. We don't get up early on Sundays."
   },
   {
@@ -829,9 +1015,9 @@
    "text": "She can swim."
   },
   {
-   "f": "c139.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c537.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I can't sing."
   },
   {
@@ -871,10 +1057,34 @@
    "text": "She can cook pasta."
   },
   {
-   "f": "c146.mp3",
+   "f": "c538.mp3",
    "voice": "chris",
    "vid": "iP95p4xoKVk53GoZ742B",
-   "text": "Ride a bike. Play the guitar. Speak French. Cook dinner. Draw pictures."
+   "text": "Ride a bike."
+  },
+  {
+   "f": "c539.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "Play the guitar."
+  },
+  {
+   "f": "c540.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "Speak French."
+  },
+  {
+   "f": "c541.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "Cook dinner."
+  },
+  {
+   "f": "c542.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "Draw pictures."
   },
   {
    "f": "c147.mp3",
@@ -907,7 +1117,7 @@
    "text": "My grandma can't use a phone."
   },
   {
-   "f": "c152.mp3",
+   "f": "c152b.mp3",
    "voice": "chris",
    "vid": "iP95p4xoKVk53GoZ742B",
    "text": "Can you cook? Yes, I can."
@@ -949,10 +1159,40 @@
    "text": "My mum drinks coffee every morning."
   },
   {
-   "f": "c159.mp3",
+   "f": "c543.mp3",
    "voice": "chris",
    "vid": "iP95p4xoKVk53GoZ742B",
-   "text": "She watches. She plays. She studies. She goes. She finishes. She has."
+   "text": "She watches."
+  },
+  {
+   "f": "c544.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "She plays."
+  },
+  {
+   "f": "c545.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "She studies."
+  },
+  {
+   "f": "c546.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "She goes."
+  },
+  {
+   "f": "c547.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "She finishes."
+  },
+  {
+   "f": "c548.mp3",
+   "voice": "chris",
+   "vid": "iP95p4xoKVk53GoZ742B",
+   "text": "She has."
   },
   {
    "f": "c160.mp3",
@@ -1057,10 +1297,28 @@
    "text": "He doesn't watch TV."
   },
   {
-   "f": "c177.mp3",
+   "f": "c612.mp3",
    "voice": "liam",
    "vid": "TX3LPaxmHKxFdv7VOQHJ",
-   "text": "Yes, he does. No, they don't. Yes, she is. No, it can't."
+   "text": "Yes, he does."
+  },
+  {
+   "f": "c613.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "No, they don't."
+  },
+  {
+   "f": "c614.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Yes, she is."
+  },
+  {
+   "f": "c615.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "No, it can't."
   },
   {
    "f": "c178.mp3",
@@ -1099,9 +1357,9 @@
    "text": "What time does Mai get up? She gets up at 6:30. She doesn't have breakfast at home."
   },
   {
-   "f": "c184.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c549.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "I always get up at 6."
   },
   {
@@ -1129,16 +1387,40 @@
    "text": "Three times a week."
   },
   {
-   "f": "c189.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c550.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I never eat fish."
   },
   {
-   "f": "c190.mp3",
+   "f": "c551.mp3",
    "voice": "eric",
    "vid": "cjVigY5qzO86Huf0OWal",
-   "text": "Always. Usually. Often. Sometimes. Never."
+   "text": "Always."
+  },
+  {
+   "f": "c552.mp3",
+   "voice": "eric",
+   "vid": "cjVigY5qzO86Huf0OWal",
+   "text": "Usually."
+  },
+  {
+   "f": "c553.mp3",
+   "voice": "eric",
+   "vid": "cjVigY5qzO86Huf0OWal",
+   "text": "Often."
+  },
+  {
+   "f": "c554.mp3",
+   "voice": "eric",
+   "vid": "cjVigY5qzO86Huf0OWal",
+   "text": "Sometimes."
+  },
+  {
+   "f": "c555.mp3",
+   "voice": "eric",
+   "vid": "cjVigY5qzO86Huf0OWal",
+   "text": "Never."
   },
   {
    "f": "c191.mp3",
@@ -1183,9 +1465,9 @@
    "text": "My dad always drinks coffee. My mum is never late."
   },
   {
-   "f": "c198.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c556.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "I usually walk to school."
   },
   {
@@ -1237,7 +1519,7 @@
    "text": "Does Mai have a phone?"
   },
   {
-   "f": "c207.mp3",
+   "f": "c207b.mp3",
    "voice": "matilda",
    "vid": "XrExE9yKIg1WjnnlVkGX",
    "text": "No, she doesn't."
@@ -1249,9 +1531,9 @@
    "text": "My brother has a new bike."
   },
   {
-   "f": "c209.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c557.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "We have a big garden."
   },
   {
@@ -1267,13 +1549,13 @@
    "text": "Does Tom have a computer?"
   },
   {
-   "f": "c212.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c558.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "I have a dog. I don't have a cat. My sister has a bird."
   },
   {
-   "f": "c213.mp3",
+   "f": "c213b.mp3",
    "voice": "liam",
    "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "He doesn't have a camera."
@@ -1387,7 +1669,7 @@
    "text": "I'm from Japan."
   },
   {
-   "f": "c232.mp3",
+   "f": "c232b.mp3",
    "voice": "liam",
    "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "I'm from France."
@@ -1411,7 +1693,7 @@
    "text": "I'm Japanese."
   },
   {
-   "f": "c236.mp3",
+   "f": "c236b.mp3",
    "voice": "liam",
    "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "I'm French."
@@ -1537,75 +1819,75 @@
    "text": "He's 45 years old."
   },
   {
-   "f": "c257.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c559.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "This is my bag."
   },
   {
-   "f": "c258.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c560.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "These are my books."
   },
   {
-   "f": "c259.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c561.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "That is my phone."
   },
   {
-   "f": "c260.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c562.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "Those are my shoes."
   },
   {
-   "f": "c261.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c563.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "It is new."
   },
   {
-   "f": "c262.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c564.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "It is big."
   },
   {
-   "f": "c263.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c565.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "It is old."
   },
   {
-   "f": "c264.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c566.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "It is nice."
   },
   {
-   "f": "c265.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c567.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "They are new."
   },
   {
-   "f": "c266.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c568.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "They are big."
   },
   {
-   "f": "c267.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c569.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "They are old."
   },
   {
-   "f": "c268.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c570.mp3",
+   "voice": "liam",
+   "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "They are nice."
   },
   {
@@ -2035,69 +2317,75 @@
    "text": "My shoes are behind the door."
   },
   {
-   "f": "c340.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c571.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
+   "text": "I get up at 6."
+  },
+  {
+   "f": "c572.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I get up at 6:30."
   },
   {
-   "f": "c341.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c573.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I get up at 7."
   },
   {
-   "f": "c342.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c574.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I have breakfast at 6."
   },
   {
-   "f": "c343.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c575.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I have breakfast at 6:30."
   },
   {
-   "f": "c344.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c576.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I have breakfast at 7."
   },
   {
-   "f": "c345.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c577.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I go to school at 6."
   },
   {
-   "f": "c346.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c578.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I go to school at 6:30."
   },
   {
-   "f": "c347.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c579.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I go to school at 7."
   },
   {
-   "f": "c348.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c580.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I don't watch TV in the morning."
   },
   {
-   "f": "c349.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c581.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I don't play games in the morning."
   },
   {
-   "f": "c350.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c582.mp3",
+   "voice": "laura",
+   "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "I don't drink coffee in the morning."
   },
   {
@@ -2155,7 +2443,7 @@
    "text": "I don't like shopping."
   },
   {
-   "f": "c360.mp3",
+   "f": "c360b.mp3",
    "voice": "liam",
    "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "I play football on Saturday in the morning."
@@ -2167,13 +2455,13 @@
    "text": "I play football on Saturday in the afternoon."
   },
   {
-   "f": "c362.mp3",
+   "f": "c362b.mp3",
    "voice": "liam",
    "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "I play football on Saturday in the evening."
   },
   {
-   "f": "c363.mp3",
+   "f": "c363b.mp3",
    "voice": "liam",
    "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "I play football on Sunday in the morning."
@@ -2239,7 +2527,7 @@
    "text": "I go swimming on Sunday in the afternoon."
   },
   {
-   "f": "c374.mp3",
+   "f": "c374b.mp3",
    "voice": "liam",
    "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "I go swimming on Sunday in the evening."
@@ -2263,7 +2551,7 @@
    "text": "I go swimming on Friday in the evening."
   },
   {
-   "f": "c378.mp3",
+   "f": "c378b.mp3",
    "voice": "liam",
    "vid": "TX3LPaxmHKxFdv7VOQHJ",
    "text": "I visit my grandma on Saturday in the morning."
@@ -2383,7 +2671,7 @@
    "text": "My friend can speak English well."
   },
   {
-   "f": "c398.mp3",
+   "f": "c398b.mp3",
    "voice": "laura",
    "vid": "FGY2WhTYpPnrIDTdsKH5",
    "text": "My dog can jump very high."
@@ -2641,7 +2929,7 @@
    "text": "Does Tom watch cartoons?"
   },
   {
-   "f": "c441.mp3",
+   "f": "c441b.mp3",
    "voice": "sarah",
    "vid": "EXAVITQu4vr4xnSDxMaL",
    "text": "Yes, she does."
@@ -2653,7 +2941,7 @@
    "text": "Yes, he does."
   },
   {
-   "f": "c443.mp3",
+   "f": "c443b.mp3",
    "voice": "sarah",
    "vid": "EXAVITQu4vr4xnSDxMaL",
    "text": "she likes pizza every day."
@@ -2725,183 +3013,177 @@
    "text": "But he doesn't read comics."
   },
   {
-   "f": "c455.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c583.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I always get up early."
   },
   {
-   "f": "c456.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c584.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I always walk to school."
   },
   {
-   "f": "c457.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c585.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I always eat vegetables."
   },
   {
-   "f": "c458.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c586.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I usually get up early."
   },
   {
-   "f": "c459.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c587.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I usually walk to school."
   },
   {
-   "f": "c460.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c588.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I usually eat vegetables."
   },
   {
-   "f": "c461.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c589.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I sometimes get up early."
   },
   {
-   "f": "c462.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c590.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I sometimes walk to school."
   },
   {
-   "f": "c463.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c591.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I sometimes eat vegetables."
   },
   {
-   "f": "c464.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c592.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I never get up early."
   },
   {
-   "f": "c465.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c593.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I never walk to school."
   },
   {
-   "f": "c466.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c594.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "I never eat vegetables."
   },
   {
-   "f": "c467.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c595.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "My mum always drinks coffee."
   },
   {
-   "f": "c468.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c596.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "My mum often drinks coffee."
   },
   {
-   "f": "c469.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c597.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "My mum never drinks coffee."
   },
   {
-   "f": "c470.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c598.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "My brother always plays games."
   },
   {
-   "f": "c471.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c599.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "My brother often plays games."
   },
   {
-   "f": "c472.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c600.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "My brother never plays games."
   },
   {
-   "f": "c473.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c601.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "My dog always sleeps on the sofa."
   },
   {
-   "f": "c474.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c602.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "My dog often sleeps on the sofa."
   },
   {
-   "f": "c475.mp3",
-   "voice": "cherry",
-   "vid": "XJ2fW4ybq7HouelYYGcL",
+   "f": "c603.mp3",
+   "voice": "jessica",
+   "vid": "cgSgspJ2msm6clMCkdW9",
    "text": "My dog never sleeps on the sofa."
   },
   {
-   "f": "c476.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
-   "text": "I have a cat."
-  },
-  {
-   "f": "c477.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c604.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "I have a bike."
   },
   {
-   "f": "c478.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c605.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "I have two brothers."
   },
   {
-   "f": "c479.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c606.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "My sister has a phone."
   },
   {
-   "f": "c480.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c607b.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "My brother has a guitar."
   },
   {
-   "f": "c481.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c608.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "My friend has a dog."
   },
   {
-   "f": "c482.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c609.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "We don't have a car."
   },
   {
-   "f": "c483.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c610.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "We don't have a garden."
   },
   {
-   "f": "c484.mp3",
-   "voice": "teddy",
-   "vid": "XjGYkUkzth8BPs29fmcV",
+   "f": "c611.mp3",
+   "voice": "will",
+   "vid": "bIHbv24MWmeRgasZH58o",
    "text": "We don't have a TV."
   }
  ],
@@ -2925,16 +3207,20 @@
    "c006.mp3"
   ],
   "I'm. You're. She's. They're. We're.": [
-   "c007.mp3"
+   "c485.mp3",
+   "c486.mp3",
+   "c487.mp3",
+   "c488.mp3",
+   "c489.mp3"
   ],
   "We are students.": [
-   "c008.mp3"
+   "c490.mp3"
   ],
   "That is my brother.": [
    "c009.mp3"
   ],
   "I am Vy. I am fourteen. My friends are nice.": [
-   "c010.mp3"
+   "c491.mp3"
   ],
   "He is a doctor.": [
    "c011.mp3"
@@ -2949,7 +3235,7 @@
    "c014.mp3"
   ],
   "I am Vy and I am a student.": [
-   "c015.mp3"
+   "c015b.mp3"
   ],
   "Kenji and Yumi are from Japan. Kenji is fifteen and Yumi is thirteen.": [
    "c016.mp3"
@@ -2978,7 +3264,11 @@
    "c025.mp3"
   ],
   "Japanese. French. Chinese. American. Italian.": [
-   "c026.mp3"
+   "c492.mp3",
+   "c493.mp3",
+   "c494.mp3",
+   "c495.mp3",
+   "c496.mp3"
   ],
   "She is from France.": [
    "c027.mp3"
@@ -2993,10 +3283,10 @@
    "c030.mp3"
   ],
   "Are you from Japan? No, I'm not. I'm from Korea. I'm Korean.": [
-   "c031.mp3"
+   "c031b.mp3"
   ],
   "They aren't French.": [
-   "c032.mp3"
+   "c032b.mp3"
   ],
   "Is she Japanese? Yes, she is.": [
    "c033.mp3"
@@ -3015,7 +3305,7 @@
   ],
   "What's your name? — My name's Vy.": [
    "c038.mp3",
-   "c039.mp3"
+   "c497.mp3"
   ],
   "His name is Nam.": [
    "c040.mp3"
@@ -3024,7 +3314,11 @@
    "c041.mp3"
   ],
   "My. Her. Their. Our. His.": [
-   "c042.mp3"
+   "c498.mp3",
+   "c499.mp3",
+   "c500.mp3",
+   "c501.mp3",
+   "c502.mp3"
   ],
   "My parents are teachers. Their school is big.": [
    "c043.mp3"
@@ -3063,10 +3357,14 @@
    "c054.mp3"
   ],
   "Boxes. Watches. Cities. Children. Phones.": [
-   "c055.mp3"
+   "c503.mp3",
+   "c504.mp3",
+   "c505.mp3",
+   "c506.mp3",
+   "c507.mp3"
   ],
   "What's this? It's an apple.": [
-   "c056.mp3"
+   "c056b.mp3"
   ],
   "These are boxes.": [
    "c057.mp3"
@@ -3084,7 +3382,7 @@
    "c061.mp3"
   ],
   "Are those Tom's shoes? No, they aren't. His shoes are here.": [
-   "c062.mp3"
+   "c062b.mp3"
   ],
   "There is a lamp on the table.": [
    "c063.mp3"
@@ -3133,7 +3431,11 @@
    "c078.mp3"
   ],
   "In. On. Under. Behind. Next to.": [
-   "c079.mp3"
+   "c508.mp3",
+   "c509.mp3",
+   "c510.mp3",
+   "c511.mp3",
+   "c512.mp3"
   ],
   "The ball is in front of the box.": [
    "c080.mp3"
@@ -3163,17 +3465,17 @@
    "c088.mp3"
   ],
   "I get up at 6.": [
-   "c089.mp3"
+   "c513.mp3"
   ],
   "We go to school by bus.": [
    "c090.mp3"
   ],
   "We don't watch TV in the morning.": [
-   "c091.mp3"
+   "c514.mp3"
   ],
   "Do you play football? — Yes, I do. / No, I don’t.": [
    "c092.mp3",
-   "c093.mp3"
+   "c515b.mp3"
   ],
   "I have breakfast at 7.": [
    "c094.mp3"
@@ -3188,13 +3490,17 @@
    "c097.mp3"
   ],
   "Get up. Have breakfast. Go to school. Do homework. Watch TV.": [
-   "c098.mp3"
+   "c516.mp3",
+   "c517.mp3",
+   "c518.mp3",
+   "c519.mp3",
+   "c520.mp3"
   ],
   "We get up at 6. We don't walk to school. We go by bus.": [
    "c099.mp3"
   ],
   "I don't watch TV after dinner.": [
-   "c100.mp3"
+   "c521.mp3"
   ],
   "Do you play games?": [
    "c101.mp3"
@@ -3206,7 +3512,7 @@
    "c103.mp3"
   ],
   "Do you play football? Yes, I do.": [
-   "c104.mp3"
+   "c104b.mp3"
   ],
   "My parents are teachers. They don't work on Saturday. Do you have a big family?": [
    "c105.mp3"
@@ -3221,14 +3527,18 @@
    "c108.mp3"
   ],
   "I don't like cooking.": [
-   "c109.mp3"
+   "c522.mp3"
   ],
   "Do you like reading? — Yes, I do.": [
    "c110.mp3",
-   "c111.mp3"
+   "c111b.mp3"
   ],
   "Swimming. Dancing. Reading. Running. Riding.": [
-   "c112.mp3"
+   "c523.mp3",
+   "c524.mp3",
+   "c525.mp3",
+   "c526.mp3",
+   "c527.mp3"
   ],
   "They love playing football.": [
    "c113.mp3"
@@ -3237,10 +3547,10 @@
    "c114.mp3"
   ],
   "We hate getting up early.": [
-   "c115.mp3"
+   "c528.mp3"
   ],
   "I love reading and I like drawing. I don't like running.": [
-   "c116.mp3"
+   "c529.mp3"
   ],
   "They don't like dancing.": [
    "c117.mp3"
@@ -3265,7 +3575,7 @@
   ],
   "What time do you get up? — I get up at half past six.": [
    "c124.mp3",
-   "c125.mp3"
+   "c530.mp3"
   ],
   "I go to school on Monday.": [
    "c126.mp3"
@@ -3274,13 +3584,16 @@
    "c127.mp3"
   ],
   "Seven o'clock. Half past seven. Quarter past seven. Quarter to eight.": [
-   "c128.mp3"
+   "c531.mp3",
+   "c532.mp3",
+   "c533.mp3",
+   "c534.mp3"
   ],
   "I don't go to school on Sunday.": [
    "c129.mp3"
   ],
   "I get up at six.": [
-   "c130.mp3"
+   "c535.mp3"
   ],
   "I play football on Saturdays. I do homework in the evening and go to bed at 10 o'clock.": [
    "c131.mp3"
@@ -3301,13 +3614,13 @@
    "c136.mp3"
   ],
   "On Sundays my friends and I like swimming. We don't get up early on Sundays.": [
-   "c137.mp3"
+   "c536.mp3"
   ],
   "She can swim.": [
    "c138.mp3"
   ],
   "I can't sing.": [
-   "c139.mp3"
+   "c537.mp3"
   ],
   "Can you ride a bike? — Yes, I can.": [
    "c140.mp3",
@@ -3326,7 +3639,11 @@
    "c145.mp3"
   ],
   "Ride a bike. Play the guitar. Speak French. Cook dinner. Draw pictures.": [
-   "c146.mp3"
+   "c538.mp3",
+   "c539.mp3",
+   "c540.mp3",
+   "c541.mp3",
+   "c542.mp3"
   ],
   "I can swim but I can't dive. Can you swim?": [
    "c147.mp3"
@@ -3344,7 +3661,7 @@
    "c151.mp3"
   ],
   "Can you cook? Yes, I can.": [
-   "c152.mp3"
+   "c152b.mp3"
   ],
   "My brother loves playing football. He can run fast, but he can't swim.": [
    "c153.mp3"
@@ -3365,7 +3682,12 @@
    "c158.mp3"
   ],
   "She watches. She plays. She studies. She goes. She finishes. She has.": [
-   "c159.mp3"
+   "c543.mp3",
+   "c544.mp3",
+   "c545.mp3",
+   "c546.mp3",
+   "c547.mp3",
+   "c548.mp3"
   ],
   "He watches TV after school.": [
    "c160.mp3"
@@ -3420,7 +3742,10 @@
    "c172.mp3"
   ],
   "Yes, he does. No, they don't. Yes, she is. No, it can't.": [
-   "c177.mp3"
+   "c612.mp3",
+   "c613.mp3",
+   "c614.mp3",
+   "c615.mp3"
   ],
   "My dad doesn't drink coffee. He drinks tea. Does he drink milk? No, he doesn't.": [
    "c178.mp3"
@@ -3441,7 +3766,7 @@
    "c183.mp3"
   ],
   "I always get up at 6.": [
-   "c184.mp3"
+   "c549.mp3"
   ],
   "She usually walks to school.": [
    "c185.mp3"
@@ -3454,10 +3779,14 @@
    "c188.mp3"
   ],
   "I never eat fish.": [
-   "c189.mp3"
+   "c550.mp3"
   ],
   "Always. Usually. Often. Sometimes. Never.": [
-   "c190.mp3"
+   "c551.mp3",
+   "c552.mp3",
+   "c553.mp3",
+   "c554.mp3",
+   "c555.mp3"
   ],
   "She always goes to school by bus.": [
    "c191.mp3"
@@ -3481,7 +3810,7 @@
    "c197.mp3"
   ],
   "I usually walk to school.": [
-   "c198.mp3"
+   "c556.mp3"
   ],
   "My brother never does homework and he is always late.": [
    "c199.mp3"
@@ -3503,32 +3832,32 @@
   ],
   "Do you have a pet? — Yes, I do.": [
    "c205.mp3",
-   "c111.mp3"
+   "c111b.mp3"
   ],
   "Does Mai have a phone? — No, she doesn’t.": [
    "c206.mp3",
-   "c207.mp3"
+   "c207b.mp3"
   ],
   "My brother has a new bike.": [
    "c208.mp3"
   ],
   "We have a big garden.": [
-   "c209.mp3"
+   "c557.mp3"
   ],
   "She doesn't have a pet.": [
    "c210.mp3"
   ],
   "Yes, I do.": [
-   "c111.mp3"
+   "c111b.mp3"
   ],
   "Does Tom have a computer?": [
    "c211.mp3"
   ],
   "I have a dog. I don't have a cat. My sister has a bird.": [
-   "c212.mp3"
+   "c558.mp3"
   ],
   "He doesn't have a camera.": [
-   "c213.mp3"
+   "c213b.mp3"
   ],
   "Do they have a car?": [
    "c214.mp3"
@@ -3560,11 +3889,11 @@
   "u1l1|I'm a swimmer.": "c229.mp3",
   "u1l2|I'm from Vietnam.": "c230.mp3",
   "u1l2|I'm from Japan.": "c231.mp3",
-  "u1l2|I'm from France.": "c232.mp3",
+  "u1l2|I'm from France.": "c232b.mp3",
   "u1l2|I'm from Italy.": "c233.mp3",
   "u1l2|I'm Vietnamese.": "c234.mp3",
   "u1l2|I'm Japanese.": "c235.mp3",
-  "u1l2|I'm French.": "c236.mp3",
+  "u1l2|I'm French.": "c236b.mp3",
   "u1l2|I'm Italian.": "c237.mp3",
   "u1l2|I'm not from China.": "c238.mp3",
   "u1l2|I'm not from the USA.": "c239.mp3",
@@ -3585,18 +3914,18 @@
   "u1l3|He's 16 years old.": "c254.mp3",
   "u1l3|He's 40 years old.": "c255.mp3",
   "u1l3|He's 45 years old.": "c256.mp3",
-  "u2l1|This is my bag.": "c257.mp3",
-  "u2l1|These are my books.": "c258.mp3",
-  "u2l1|That is my phone.": "c259.mp3",
-  "u2l1|Those are my shoes.": "c260.mp3",
-  "u2l1|It is new.": "c261.mp3",
-  "u2l1|It is big.": "c262.mp3",
-  "u2l1|It is old.": "c263.mp3",
-  "u2l1|It is nice.": "c264.mp3",
-  "u2l1|They are new.": "c265.mp3",
-  "u2l1|They are big.": "c266.mp3",
-  "u2l1|They are old.": "c267.mp3",
-  "u2l1|They are nice.": "c268.mp3",
+  "u2l1|This is my bag.": "c559.mp3",
+  "u2l1|These are my books.": "c560.mp3",
+  "u2l1|That is my phone.": "c561.mp3",
+  "u2l1|Those are my shoes.": "c562.mp3",
+  "u2l1|It is new.": "c563.mp3",
+  "u2l1|It is big.": "c564.mp3",
+  "u2l1|It is old.": "c565.mp3",
+  "u2l1|It is nice.": "c566.mp3",
+  "u2l1|They are new.": "c567.mp3",
+  "u2l1|They are big.": "c568.mp3",
+  "u2l1|They are old.": "c569.mp3",
+  "u2l1|They are nice.": "c570.mp3",
   "u2l2|In my room, there is a bed.": "c269.mp3",
   "u2l2|In my room, there is a desk.": "c270.mp3",
   "u2l2|In my room, there are two chairs.": "c271.mp3",
@@ -3668,18 +3997,18 @@
   "u2l3|My shoes are behind the desk.": "c337.mp3",
   "u2l3|My shoes are behind the sofa.": "c338.mp3",
   "u2l3|My shoes are behind the door.": "c339.mp3",
-  "u3l1|I get up at 6.": "c089.mp3",
-  "u3l1|I get up at 6:30.": "c340.mp3",
-  "u3l1|I get up at 7.": "c341.mp3",
-  "u3l1|I have breakfast at 6.": "c342.mp3",
-  "u3l1|I have breakfast at 6:30.": "c343.mp3",
-  "u3l1|I have breakfast at 7.": "c344.mp3",
-  "u3l1|I go to school at 6.": "c345.mp3",
-  "u3l1|I go to school at 6:30.": "c346.mp3",
-  "u3l1|I go to school at 7.": "c347.mp3",
-  "u3l1|I don't watch TV in the morning.": "c348.mp3",
-  "u3l1|I don't play games in the morning.": "c349.mp3",
-  "u3l1|I don't drink coffee in the morning.": "c350.mp3",
+  "u3l1|I get up at 6.": "c571.mp3",
+  "u3l1|I get up at 6:30.": "c572.mp3",
+  "u3l1|I get up at 7.": "c573.mp3",
+  "u3l1|I have breakfast at 6.": "c574.mp3",
+  "u3l1|I have breakfast at 6:30.": "c575.mp3",
+  "u3l1|I have breakfast at 7.": "c576.mp3",
+  "u3l1|I go to school at 6.": "c577.mp3",
+  "u3l1|I go to school at 6:30.": "c578.mp3",
+  "u3l1|I go to school at 7.": "c579.mp3",
+  "u3l1|I don't watch TV in the morning.": "c580.mp3",
+  "u3l1|I don't play games in the morning.": "c581.mp3",
+  "u3l1|I don't drink coffee in the morning.": "c582.mp3",
   "u3l2|I love swimming.": "c351.mp3",
   "u3l2|I love dancing.": "c352.mp3",
   "u3l2|I love reading.": "c353.mp3",
@@ -3689,10 +4018,10 @@
   "u3l2|I don't like running.": "c357.mp3",
   "u3l2|I don't like getting up early.": "c358.mp3",
   "u3l2|I don't like shopping.": "c359.mp3",
-  "u3l3|I play football on Saturday in the morning.": "c360.mp3",
+  "u3l3|I play football on Saturday in the morning.": "c360b.mp3",
   "u3l3|I play football on Saturday in the afternoon.": "c361.mp3",
-  "u3l3|I play football on Saturday in the evening.": "c362.mp3",
-  "u3l3|I play football on Sunday in the morning.": "c363.mp3",
+  "u3l3|I play football on Saturday in the evening.": "c362b.mp3",
+  "u3l3|I play football on Sunday in the morning.": "c363b.mp3",
   "u3l3|I play football on Sunday in the afternoon.": "c364.mp3",
   "u3l3|I play football on Sunday in the evening.": "c365.mp3",
   "u3l3|I play football on Friday in the morning.": "c366.mp3",
@@ -3703,11 +4032,11 @@
   "u3l3|I go swimming on Saturday in the evening.": "c371.mp3",
   "u3l3|I go swimming on Sunday in the morning.": "c372.mp3",
   "u3l3|I go swimming on Sunday in the afternoon.": "c373.mp3",
-  "u3l3|I go swimming on Sunday in the evening.": "c374.mp3",
+  "u3l3|I go swimming on Sunday in the evening.": "c374b.mp3",
   "u3l3|I go swimming on Friday in the morning.": "c375.mp3",
   "u3l3|I go swimming on Friday in the afternoon.": "c376.mp3",
   "u3l3|I go swimming on Friday in the evening.": "c377.mp3",
-  "u3l3|I visit my grandma on Saturday in the morning.": "c378.mp3",
+  "u3l3|I visit my grandma on Saturday in the morning.": "c378b.mp3",
   "u3l3|I visit my grandma on Saturday in the afternoon.": "c379.mp3",
   "u3l3|I visit my grandma on Saturday in the evening.": "c380.mp3",
   "u3l3|I visit my grandma on Sunday in the morning.": "c381.mp3",
@@ -3727,7 +4056,7 @@
   "fcan|I can't ride a horse.": "c395.mp3",
   "fcan|My mum can cook very well.": "c396.mp3",
   "fcan|My friend can speak English well.": "c397.mp3",
-  "fcan|My dog can jump very high.": "c398.mp3",
+  "fcan|My dog can jump very high.": "c398b.mp3",
   "u4l1|My friend Lan gets up at 6.": "c399.mp3",
   "u4l1|My friend Lan gets up at 6:30.": "c400.mp3",
   "u4l1|My friend Lan gets up at 7.": "c401.mp3",
@@ -3770,9 +4099,9 @@
   "u4l2|Does Tom like pizza?": "c438.mp3",
   "u4l2|Does Tom play football?": "c439.mp3",
   "u4l2|Does Tom watch cartoons?": "c440.mp3",
-  "u4l2|Yes, she does.": "c441.mp3",
+  "u4l2|Yes, she does.": "c441b.mp3",
   "u4l2|Yes, he does.": "c442.mp3",
-  "u4l2|she likes pizza every day.": "c443.mp3",
+  "u4l2|she likes pizza every day.": "c443b.mp3",
   "u4l2|she plays football every day.": "c444.mp3",
   "u4l2|she watches cartoons every day.": "c445.mp3",
   "u4l2|he likes pizza every day.": "c446.mp3",
@@ -3784,35 +4113,49 @@
   "u4l2|But he doesn't like fish.": "c452.mp3",
   "u4l2|But he doesn't play tennis.": "c453.mp3",
   "u4l2|But he doesn't read comics.": "c454.mp3",
-  "u4l3|I always get up early.": "c455.mp3",
-  "u4l3|I always walk to school.": "c456.mp3",
-  "u4l3|I always eat vegetables.": "c457.mp3",
-  "u4l3|I usually get up early.": "c458.mp3",
-  "u4l3|I usually walk to school.": "c459.mp3",
-  "u4l3|I usually eat vegetables.": "c460.mp3",
-  "u4l3|I sometimes get up early.": "c461.mp3",
-  "u4l3|I sometimes walk to school.": "c462.mp3",
-  "u4l3|I sometimes eat vegetables.": "c463.mp3",
-  "u4l3|I never get up early.": "c464.mp3",
-  "u4l3|I never walk to school.": "c465.mp3",
-  "u4l3|I never eat vegetables.": "c466.mp3",
-  "u4l3|My mum always drinks coffee.": "c467.mp3",
-  "u4l3|My mum often drinks coffee.": "c468.mp3",
-  "u4l3|My mum never drinks coffee.": "c469.mp3",
-  "u4l3|My brother always plays games.": "c470.mp3",
-  "u4l3|My brother often plays games.": "c471.mp3",
-  "u4l3|My brother never plays games.": "c472.mp3",
-  "u4l3|My dog always sleeps on the sofa.": "c473.mp3",
-  "u4l3|My dog often sleeps on the sofa.": "c474.mp3",
-  "u4l3|My dog never sleeps on the sofa.": "c475.mp3",
-  "fhave|I have a cat.": "c476.mp3",
-  "fhave|I have a bike.": "c477.mp3",
-  "fhave|I have two brothers.": "c478.mp3",
-  "fhave|My sister has a phone.": "c479.mp3",
-  "fhave|My brother has a guitar.": "c480.mp3",
-  "fhave|My friend has a dog.": "c481.mp3",
-  "fhave|We don't have a car.": "c482.mp3",
-  "fhave|We don't have a garden.": "c483.mp3",
-  "fhave|We don't have a TV.": "c484.mp3"
- }
+  "u4l3|I always get up early.": "c583.mp3",
+  "u4l3|I always walk to school.": "c584.mp3",
+  "u4l3|I always eat vegetables.": "c585.mp3",
+  "u4l3|I usually get up early.": "c586.mp3",
+  "u4l3|I usually walk to school.": "c587.mp3",
+  "u4l3|I usually eat vegetables.": "c588.mp3",
+  "u4l3|I sometimes get up early.": "c589.mp3",
+  "u4l3|I sometimes walk to school.": "c590.mp3",
+  "u4l3|I sometimes eat vegetables.": "c591.mp3",
+  "u4l3|I never get up early.": "c592.mp3",
+  "u4l3|I never walk to school.": "c593.mp3",
+  "u4l3|I never eat vegetables.": "c594.mp3",
+  "u4l3|My mum always drinks coffee.": "c595.mp3",
+  "u4l3|My mum often drinks coffee.": "c596.mp3",
+  "u4l3|My mum never drinks coffee.": "c597.mp3",
+  "u4l3|My brother always plays games.": "c598.mp3",
+  "u4l3|My brother often plays games.": "c599.mp3",
+  "u4l3|My brother never plays games.": "c600.mp3",
+  "u4l3|My dog always sleeps on the sofa.": "c601.mp3",
+  "u4l3|My dog often sleeps on the sofa.": "c602.mp3",
+  "u4l3|My dog never sleeps on the sofa.": "c603.mp3",
+  "fhave|I have a cat.": "c201.mp3",
+  "fhave|I have a bike.": "c604.mp3",
+  "fhave|I have two brothers.": "c605.mp3",
+  "fhave|My sister has a phone.": "c606.mp3",
+  "fhave|My brother has a guitar.": "c607b.mp3",
+  "fhave|My friend has a dog.": "c608.mp3",
+  "fhave|We don't have a car.": "c609.mp3",
+  "fhave|We don't have a garden.": "c610.mp3",
+  "fhave|We don't have a TV.": "c611.mp3"
+ },
+ "LIST": [
+  "I'm. You're. She's. They're. We're.",
+  "Japanese. French. Chinese. American. Italian.",
+  "My. Her. Their. Our. His.",
+  "Boxes. Watches. Cities. Children. Phones.",
+  "In. On. Under. Behind. Next to.",
+  "Get up. Have breakfast. Go to school. Do homework. Watch TV.",
+  "Swimming. Dancing. Reading. Running. Riding.",
+  "Seven o'clock. Half past seven. Quarter past seven. Quarter to eight.",
+  "Ride a bike. Play the guitar. Speak French. Cook dinner. Draw pictures.",
+  "She watches. She plays. She studies. She goes. She finishes. She has.",
+  "Yes, he does. No, they don't. Yes, she is. No, it can't.",
+  "Always. Usually. Often. Sometimes. Never."
+ ]
 }

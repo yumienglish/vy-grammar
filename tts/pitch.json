@@ -1,0 +1,3913 @@
+[
+ {
+  "f": "c001.mp3",
+  "voice": "jessica",
+  "text": "I am Vy.",
+  "m": 203,
+  "worst": 0.74,
+  "bad": []
+ },
+ {
+  "f": "c002.mp3",
+  "voice": "bella",
+  "text": "She is a doctor.",
+  "m": 281,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c003.mp3",
+  "voice": "matilda",
+  "text": "They are my friends.",
+  "m": 208,
+  "worst": 0.71,
+  "bad": []
+ },
+ {
+  "f": "c004.mp3",
+  "voice": "laura",
+  "text": "I'm fourteen.",
+  "m": 208,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c005.mp3",
+  "voice": "liam",
+  "text": "He's a student.",
+  "m": 205,
+  "worst": 0.56,
+  "bad": []
+ },
+ {
+  "f": "c006.mp3",
+  "voice": "jessica",
+  "text": "She is a teacher.",
+  "m": 208,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c007.mp3",
+  "voice": "chris",
+  "text": "I'm. You're. She's. They're. We're.",
+  "m": 119,
+  "worst": 1.06,
+  "bad": []
+ },
+ {
+  "f": "c008.mp3",
+  "voice": "teddy",
+  "text": "We are students.",
+  "m": 333,
+  "worst": 0.91,
+  "bad": []
+ },
+ {
+  "f": "c009.mp3",
+  "voice": "laura",
+  "text": "That is my brother.",
+  "m": 229,
+  "worst": 0.81,
+  "bad": []
+ },
+ {
+  "f": "c010.mp3",
+  "voice": "cherry",
+  "text": "I am Vy. I am fourteen. My friends are nice.",
+  "m": 327,
+  "worst": 1.08,
+  "bad": []
+ },
+ {
+  "f": "c011.mp3",
+  "voice": "liam",
+  "text": "He is a doctor.",
+  "m": 203,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c012.mp3",
+  "voice": "bella",
+  "text": "They're from Hanoi.",
+  "m": 205,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c013.mp3",
+  "voice": "bella",
+  "text": "She is a nurse.",
+  "m": 208,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c014.mp3",
+  "voice": "bella",
+  "text": "My mother is a chef.",
+  "m": 291,
+  "worst": 0.79,
+  "bad": []
+ },
+ {
+  "f": "c015.mp3",
+  "voice": "laura",
+  "text": "I am Vy and I am a student.",
+  "m": 180,
+  "worst": 1.43,
+  "bad": [
+   "I am Vy and I am a student. 1.43"
+  ]
+ },
+ {
+  "f": "c016.mp3",
+  "voice": "chris",
+  "text": "Kenji and Yumi are from Japan. Kenji is fifteen and Yumi is thirteen.",
+  "m": 151,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c017.mp3",
+  "voice": "jessica",
+  "text": "I'm not from China.",
+  "m": 193,
+  "worst": 0.91,
+  "bad": []
+ },
+ {
+  "f": "c018.mp3",
+  "voice": "bella",
+  "text": "She isn't a teacher.",
+  "m": 308,
+  "worst": 0.74,
+  "bad": []
+ },
+ {
+  "f": "c019.mp3",
+  "voice": "sarah",
+  "text": "Is she from Japan?",
+  "m": 232,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c020.mp3",
+  "voice": "laura",
+  "text": "Yes, she is.",
+  "m": 211,
+  "worst": 1.08,
+  "bad": []
+ },
+ {
+  "f": "c021.mp3",
+  "voice": "jessica",
+  "text": "Are they Italian?",
+  "m": 222,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c022.mp3",
+  "voice": "eric",
+  "text": "No, they aren't.",
+  "m": 170,
+  "worst": 0.71,
+  "bad": []
+ },
+ {
+  "f": "c023.mp3",
+  "voice": "jessica",
+  "text": "I'm from Japan. I'm Japanese.",
+  "m": 262,
+  "worst": 1.05,
+  "bad": []
+ },
+ {
+  "f": "c024.mp3",
+  "voice": "eric",
+  "text": "Are you from Vietnam?",
+  "m": 158,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c025.mp3",
+  "voice": "liam",
+  "text": "Yes, he is.",
+  "m": 170,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c026.mp3",
+  "voice": "chris",
+  "text": "Japanese. French. Chinese. American. Italian.",
+  "m": 100,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c027.mp3",
+  "voice": "bella",
+  "text": "She is from France.",
+  "m": 254,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c028.mp3",
+  "voice": "liam",
+  "text": "We aren't Chinese.",
+  "m": 143,
+  "worst": 0.42,
+  "bad": []
+ },
+ {
+  "f": "c029.mp3",
+  "voice": "roger",
+  "text": "Are they from Italy?",
+  "m": 139,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c030.mp3",
+  "voice": "liam",
+  "text": "Is he American?",
+  "m": 134,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c031.mp3",
+  "voice": "matilda",
+  "text": "Are you from Japan? No, I'm not. I'm from Korea. I'm Korean.",
+  "m": 254,
+  "worst": 1.45,
+  "bad": [
+   "No, I'm not. 1.45"
+  ]
+ },
+ {
+  "f": "c032.mp3",
+  "voice": "laura",
+  "text": "They aren't French.",
+  "m": 242,
+  "worst": 1.22,
+  "bad": [
+   "They aren't French. 1.22"
+  ]
+ },
+ {
+  "f": "c033.mp3",
+  "voice": "matilda",
+  "text": "Is she Japanese? Yes, she is.",
+  "m": 229,
+  "worst": 0.68,
+  "bad": []
+ },
+ {
+  "f": "c034.mp3",
+  "voice": "will",
+  "text": "Hi! I am Lucas. I'm Brazilian. My sister is not a student. She is a nurse.",
+  "m": 99,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c035.mp3",
+  "voice": "jessica",
+  "text": "This is my brother. His name is Nam.",
+  "m": 190,
+  "worst": 0.83,
+  "bad": []
+ },
+ {
+  "f": "c036.mp3",
+  "voice": "will",
+  "text": "This is Anna. Her bag is red.",
+  "m": 103,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c037.mp3",
+  "voice": "bella",
+  "text": "Lan's bag is blue.",
+  "m": 205,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c038.mp3",
+  "voice": "matilda",
+  "text": "What's your name?",
+  "m": 219,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c039.mp3",
+  "voice": "teddy",
+  "text": "My name's Vy.",
+  "m": 267,
+  "worst": 0.91,
+  "bad": []
+ },
+ {
+  "f": "c040.mp3",
+  "voice": "will",
+  "text": "His name is Nam.",
+  "m": 110,
+  "worst": 0.84,
+  "bad": []
+ },
+ {
+  "f": "c041.mp3",
+  "voice": "liam",
+  "text": "Our teacher is Ms Hoa.",
+  "m": 167,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c042.mp3",
+  "voice": "bella",
+  "text": "My. Her. Their. Our. His.",
+  "m": 200,
+  "worst": 1.07,
+  "bad": []
+ },
+ {
+  "f": "c043.mp3",
+  "voice": "eric",
+  "text": "My parents are teachers. Their school is big.",
+  "m": 157,
+  "worst": 0.62,
+  "bad": []
+ },
+ {
+  "f": "c044.mp3",
+  "voice": "bella",
+  "text": "What's your name? My name's Vy.",
+  "m": 225,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c045.mp3",
+  "voice": "laura",
+  "text": "Mai's bag is red.",
+  "m": 170,
+  "worst": 0.89,
+  "bad": []
+ },
+ {
+  "f": "c046.mp3",
+  "voice": "chris",
+  "text": "Minh's phone",
+  "m": 96,
+  "worst": 1.04,
+  "bad": []
+ },
+ {
+  "f": "c047.mp3",
+  "voice": "will",
+  "text": "Nam's mother is a doctor.",
+  "m": 110,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c048.mp3",
+  "voice": "laura",
+  "text": "How old is your sister?",
+  "m": 308,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c049.mp3",
+  "voice": "liam",
+  "text": "Where are you from? What is your name?",
+  "m": 203,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c050.mp3",
+  "voice": "sarah",
+  "text": "This is Kenji. He's Japanese. His sister's name is Aya.",
+  "m": 198,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c051.mp3",
+  "voice": "laura",
+  "text": "This is my pen.",
+  "m": 250,
+  "worst": 0.6,
+  "bad": []
+ },
+ {
+  "f": "c052.mp3",
+  "voice": "matilda",
+  "text": "Those are my shoes.",
+  "m": 262,
+  "worst": 1.07,
+  "bad": []
+ },
+ {
+  "f": "c053.mp3",
+  "voice": "matilda",
+  "text": "These are my books.",
+  "m": 188,
+  "worst": 1.15,
+  "bad": []
+ },
+ {
+  "f": "c054.mp3",
+  "voice": "eric",
+  "text": "It's an umbrella.",
+  "m": 152,
+  "worst": 1.15,
+  "bad": []
+ },
+ {
+  "f": "c055.mp3",
+  "voice": "bella",
+  "text": "Boxes. Watches. Cities. Children. Phones.",
+  "m": 276,
+  "worst": 1.04,
+  "bad": []
+ },
+ {
+  "f": "c056.mp3",
+  "voice": "sarah",
+  "text": "What's this? It's an apple.",
+  "m": 258,
+  "worst": 1.57,
+  "bad": [
+   "It's an apple. 1.57"
+  ]
+ },
+ {
+  "f": "c057.mp3",
+  "voice": "chris",
+  "text": "These are boxes.",
+  "m": 152,
+  "worst": 0.69,
+  "bad": []
+ },
+ {
+  "f": "c058.mp3",
+  "voice": "jessica",
+  "text": "Are those your cameras?",
+  "m": 276,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c059.mp3",
+  "voice": "roger",
+  "text": "That is my watch.",
+  "m": 132,
+  "worst": 1.19,
+  "bad": []
+ },
+ {
+  "f": "c060.mp3",
+  "voice": "bella",
+  "text": "These are my chairs.",
+  "m": 172,
+  "worst": 0.8,
+  "bad": []
+ },
+ {
+  "f": "c061.mp3",
+  "voice": "sarah",
+  "text": "This is an umbrella.",
+  "m": 222,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c062.mp3",
+  "voice": "eric",
+  "text": "Are those Tom's shoes? No, they aren't. His shoes are here.",
+  "m": 165,
+  "worst": 1.57,
+  "bad": [
+   "No, they aren't. 1.57"
+  ]
+ },
+ {
+  "f": "c063.mp3",
+  "voice": "sarah",
+  "text": "There is a lamp on the table.",
+  "m": 168,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c064.mp3",
+  "voice": "matilda",
+  "text": "There are three bedrooms.",
+  "m": 235,
+  "worst": 0.5,
+  "bad": []
+ },
+ {
+  "f": "c065.mp3",
+  "voice": "jessica",
+  "text": "There isn't a garden.",
+  "m": 211,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c066.mp3",
+  "voice": "chris",
+  "text": "There is a sofa in the living room.",
+  "m": 140,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c067.mp3",
+  "voice": "chris",
+  "text": "No, there isn't.",
+  "m": 70,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c068.mp3",
+  "voice": "sarah",
+  "text": "There is an armchair. There are some books. Are there any windows? Is there a garden?",
+  "m": 205,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c069.mp3",
+  "voice": "laura",
+  "text": "There is a bed and there are two windows. There aren't any posters.",
+  "m": 186,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c070.mp3",
+  "voice": "will",
+  "text": "Are there any cups in the kitchen?",
+  "m": 96,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c071.mp3",
+  "voice": "laura",
+  "text": "Are there any chairs?",
+  "m": 271,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c072.mp3",
+  "voice": "jessica",
+  "text": "There is a cat in the kitchen.",
+  "m": 258,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c073.mp3",
+  "voice": "bella",
+  "text": "There are two sofas in our living room.",
+  "m": 203,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c074.mp3",
+  "voice": "eric",
+  "text": "Is there a desk in your room, Vy? Yes, there is. My desk is white.",
+  "m": 154,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c075.mp3",
+  "voice": "bella",
+  "text": "The ball is in the box.",
+  "m": 198,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c076.mp3",
+  "voice": "jessica",
+  "text": "Where is the cat?",
+  "m": 163,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c077.mp3",
+  "voice": "bella",
+  "text": "It's between the sofa and the lamp.",
+  "m": 229,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c078.mp3",
+  "voice": "sarah",
+  "text": "The ball is under the table.",
+  "m": 229,
+  "worst": 0.74,
+  "bad": []
+ },
+ {
+  "f": "c079.mp3",
+  "voice": "eric",
+  "text": "In. On. Under. Behind. Next to.",
+  "m": 172,
+  "worst": 1.22,
+  "bad": [
+   "Next to. 1.22"
+  ]
+ },
+ {
+  "f": "c080.mp3",
+  "voice": "laura",
+  "text": "The ball is in front of the box.",
+  "m": 195,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c081.mp3",
+  "voice": "liam",
+  "text": "Where are my shoes?",
+  "m": 242,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c082.mp3",
+  "voice": "bella",
+  "text": "It's on the sofa, next to the lamp.",
+  "m": 203,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c083.mp3",
+  "voice": "sarah",
+  "text": "Where is the bag?",
+  "m": 208,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c084.mp3",
+  "voice": "laura",
+  "text": "It's between the boxes.",
+  "m": 271,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c085.mp3",
+  "voice": "eric",
+  "text": "My keys are on the table.",
+  "m": 133,
+  "worst": 0.75,
+  "bad": []
+ },
+ {
+  "f": "c086.mp3",
+  "voice": "laura",
+  "text": "The cat is under the bed.",
+  "m": 211,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c087.mp3",
+  "voice": "laura",
+  "text": "Where are my books? They are in my bag.",
+  "m": 203,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c088.mp3",
+  "voice": "will",
+  "text": "They are on her desk, next to her laptop.",
+  "m": 101,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c089.mp3",
+  "voice": "cherry",
+  "text": "I get up at 6.",
+  "m": 372,
+  "worst": 0.84,
+  "bad": []
+ },
+ {
+  "f": "c090.mp3",
+  "voice": "will",
+  "text": "We go to school by bus.",
+  "m": 137,
+  "worst": 0.72,
+  "bad": []
+ },
+ {
+  "f": "c091.mp3",
+  "voice": "cherry",
+  "text": "We don't watch TV in the morning.",
+  "m": 400,
+  "worst": 0.7,
+  "bad": []
+ },
+ {
+  "f": "c092.mp3",
+  "voice": "chris",
+  "text": "Do you play football?",
+  "m": 126,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c093.mp3",
+  "voice": "teddy",
+  "text": "Yes, I do. No, I don't.",
+  "m": 302,
+  "worst": 0.91,
+  "bad": []
+ },
+ {
+  "f": "c094.mp3",
+  "voice": "will",
+  "text": "I have breakfast at 7.",
+  "m": 134,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c095.mp3",
+  "voice": "will",
+  "text": "They don't go to school on Sunday.",
+  "m": 131,
+  "worst": 0.67,
+  "bad": []
+ },
+ {
+  "f": "c096.mp3",
+  "voice": "will",
+  "text": "I don't like coffee.",
+  "m": 101,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c098.mp3",
+  "voice": "bella",
+  "text": "Get up. Have breakfast. Go to school. Do homework. Watch TV.",
+  "m": 205,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c099.mp3",
+  "voice": "jessica",
+  "text": "We get up at 6. We don't walk to school. We go by bus.",
+  "m": 208,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c100.mp3",
+  "voice": "teddy",
+  "text": "I don't watch TV after dinner.",
+  "m": 262,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c101.mp3",
+  "voice": "chris",
+  "text": "Do you play games?",
+  "m": 134,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c102.mp3",
+  "voice": "laura",
+  "text": "Do they like pizza?",
+  "m": 229,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c103.mp3",
+  "voice": "jessica",
+  "text": "We do homework in the evening.",
+  "m": 229,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c104.mp3",
+  "voice": "matilda",
+  "text": "Do you play football? Yes, I do.",
+  "m": 216,
+  "worst": 1.6,
+  "bad": [
+   "Yes, I do. 1.6"
+  ]
+ },
+ {
+  "f": "c105.mp3",
+  "voice": "bella",
+  "text": "My parents are teachers. They don't work on Saturday. Do you have a big family?",
+  "m": 225,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c106.mp3",
+  "voice": "laura",
+  "text": "I like swimming.",
+  "m": 216,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c107.mp3",
+  "voice": "liam",
+  "text": "They hate getting up early.",
+  "m": 113,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c108.mp3",
+  "voice": "will",
+  "text": "We love dancing.",
+  "m": 113,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c109.mp3",
+  "voice": "teddy",
+  "text": "I don't like cooking.",
+  "m": 308,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c110.mp3",
+  "voice": "eric",
+  "text": "Do you like reading?",
+  "m": 170,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c111.mp3",
+  "voice": "laura",
+  "text": "Yes, I do.",
+  "m": 167,
+  "worst": 1.52,
+  "bad": [
+   "Yes, I do. 1.52"
+  ]
+ },
+ {
+  "f": "c112.mp3",
+  "voice": "matilda",
+  "text": "Swimming. Dancing. Reading. Running. Riding.",
+  "m": 203,
+  "worst": 1.65,
+  "bad": [
+   "Swimming. 1.65",
+   "Running. 1.23"
+  ]
+ },
+ {
+  "f": "c113.mp3",
+  "voice": "jessica",
+  "text": "They love playing football.",
+  "m": 254,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c114.mp3",
+  "voice": "eric",
+  "text": "Do you like cooking?",
+  "m": 144,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c115.mp3",
+  "voice": "teddy",
+  "text": "We hate getting up early.",
+  "m": 246,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c116.mp3",
+  "voice": "cherry",
+  "text": "I love reading and I like drawing. I don't like running.",
+  "m": 364,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c117.mp3",
+  "voice": "laura",
+  "text": "They don't like dancing.",
+  "m": 211,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c118.mp3",
+  "voice": "eric",
+  "text": "Do you love swimming?",
+  "m": 176,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c119.mp3",
+  "voice": "will",
+  "text": "I don't like shopping.",
+  "m": 138,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c120.mp3",
+  "voice": "laura",
+  "text": "I like listening to music.",
+  "m": 178,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c121.mp3",
+  "voice": "eric",
+  "text": "Do you like swimming? Yes, I do.",
+  "m": 198,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c122.mp3",
+  "voice": "liam",
+  "text": "My brothers have a bike. They love riding it. They don't like walking.",
+  "m": 147,
+  "worst": 1.07,
+  "bad": []
+ },
+ {
+  "f": "c123.mp3",
+  "voice": "laura",
+  "text": "We play football on Saturday.",
+  "m": 180,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c124.mp3",
+  "voice": "matilda",
+  "text": "What time do you get up?",
+  "m": 235,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c125.mp3",
+  "voice": "teddy",
+  "text": "I get up at half past six.",
+  "m": 327,
+  "worst": 0.79,
+  "bad": []
+ },
+ {
+  "f": "c126.mp3",
+  "voice": "jessica",
+  "text": "I go to school on Monday.",
+  "m": 163,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c127.mp3",
+  "voice": "will",
+  "text": "We have dinner at 7 o'clock.",
+  "m": 122,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c128.mp3",
+  "voice": "chris",
+  "text": "Seven o'clock. Half past seven. Quarter past seven. Quarter to eight.",
+  "m": 88,
+  "worst": 1.05,
+  "bad": []
+ },
+ {
+  "f": "c129.mp3",
+  "voice": "laura",
+  "text": "I don't go to school on Sunday.",
+  "m": 216,
+  "worst": 1.03,
+  "bad": []
+ },
+ {
+  "f": "c130.mp3",
+  "voice": "cherry",
+  "text": "I get up at six.",
+  "m": 271,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c131.mp3",
+  "voice": "will",
+  "text": "I play football on Saturdays. I do homework in the evening and go to bed at 10 o'clock.",
+  "m": 115,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c132.mp3",
+  "voice": "laura",
+  "text": "I have breakfast at half past seven.",
+  "m": 172,
+  "worst": 1.12,
+  "bad": []
+ },
+ {
+  "f": "c133.mp3",
+  "voice": "matilda",
+  "text": "What time do you go to school?",
+  "m": 254,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c134.mp3",
+  "voice": "jessica",
+  "text": "We don't have classes on Sunday.",
+  "m": 188,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c135.mp3",
+  "voice": "liam",
+  "text": "I don't watch TV in the morning.",
+  "m": 130,
+  "worst": 0.73,
+  "bad": []
+ },
+ {
+  "f": "c136.mp3",
+  "voice": "eric",
+  "text": "What time do you get up? I get up at 6 o'clock.",
+  "m": 188,
+  "worst": 0.82,
+  "bad": []
+ },
+ {
+  "f": "c137.mp3",
+  "voice": "cherry",
+  "text": "On Sundays my friends and I like swimming. We don't get up early on Sundays.",
+  "m": 348,
+  "worst": 1.25,
+  "bad": [
+   "We don't get up early on Sundays. 1.25"
+  ]
+ },
+ {
+  "f": "c138.mp3",
+  "voice": "sarah",
+  "text": "She can swim.",
+  "m": 291,
+  "worst": 0.59,
+  "bad": []
+ },
+ {
+  "f": "c139.mp3",
+  "voice": "cherry",
+  "text": "I can't sing.",
+  "m": 327,
+  "worst": 1.39,
+  "bad": [
+   "I can't sing. 1.39"
+  ]
+ },
+ {
+  "f": "c140.mp3",
+  "voice": "chris",
+  "text": "Can you ride a bike?",
+  "m": 114,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c141.mp3",
+  "voice": "will",
+  "text": "Yes, I can.",
+  "m": 108,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c142.mp3",
+  "voice": "will",
+  "text": "My cat can jump.",
+  "m": 106,
+  "worst": 0.71,
+  "bad": []
+ },
+ {
+  "f": "c143.mp3",
+  "voice": "laura",
+  "text": "No, I can't.",
+  "m": 286,
+  "worst": 1.16,
+  "bad": []
+ },
+ {
+  "f": "c144.mp3",
+  "voice": "chris",
+  "text": "He can speak English.",
+  "m": 144,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c145.mp3",
+  "voice": "laura",
+  "text": "She can cook pasta.",
+  "m": 203,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c146.mp3",
+  "voice": "chris",
+  "text": "Ride a bike. Play the guitar. Speak French. Cook dinner. Draw pictures.",
+  "m": 113,
+  "worst": 1.04,
+  "bad": []
+ },
+ {
+  "f": "c147.mp3",
+  "voice": "will",
+  "text": "I can swim but I can't dive. Can you swim?",
+  "m": 117,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c148.mp3",
+  "voice": "brian",
+  "text": "Tom can't draw cats.",
+  "m": 140,
+  "worst": 0.81,
+  "bad": []
+ },
+ {
+  "f": "c149.mp3",
+  "voice": "bella",
+  "text": "Can she play the guitar?",
+  "m": 213,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c150.mp3",
+  "voice": "eric",
+  "text": "Can your dog swim?",
+  "m": 162,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c151.mp3",
+  "voice": "carol",
+  "text": "My grandma can't use a phone.",
+  "m": 155,
+  "worst": 1.03,
+  "bad": []
+ },
+ {
+  "f": "c152.mp3",
+  "voice": "chris",
+  "text": "Can you cook? Yes, I can.",
+  "m": 176,
+  "worst": 1.26,
+  "bad": [
+   "Yes, I can. 1.26"
+  ]
+ },
+ {
+  "f": "c153.mp3",
+  "voice": "will",
+  "text": "My brother loves playing football. He can run fast, but he can't swim.",
+  "m": 106,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c154.mp3",
+  "voice": "sarah",
+  "text": "She plays tennis.",
+  "m": 184,
+  "worst": 0.75,
+  "bad": []
+ },
+ {
+  "f": "c155.mp3",
+  "voice": "brian",
+  "text": "My dad works in a bank.",
+  "m": 133,
+  "worst": 0.65,
+  "bad": []
+ },
+ {
+  "f": "c156.mp3",
+  "voice": "will",
+  "text": "He watches TV.",
+  "m": 117,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c157.mp3",
+  "voice": "jessica",
+  "text": "Lan studies English.",
+  "m": 176,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c158.mp3",
+  "voice": "sarah",
+  "text": "My mum drinks coffee every morning.",
+  "m": 190,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c159.mp3",
+  "voice": "chris",
+  "text": "She watches. She plays. She studies. She goes. She finishes. She has.",
+  "m": 85,
+  "worst": 2.18,
+  "bad": [
+   "She has. 2.18"
+  ]
+ },
+ {
+  "f": "c160.mp3",
+  "voice": "will",
+  "text": "He watches TV after school.",
+  "m": 108,
+  "worst": 1.03,
+  "bad": []
+ },
+ {
+  "f": "c161.mp3",
+  "voice": "sarah",
+  "text": "Lan studies English on Tuesdays.",
+  "m": 190,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c162.mp3",
+  "voice": "will",
+  "text": "My brother goes to bed late.",
+  "m": 114,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c163.mp3",
+  "voice": "bella",
+  "text": "Mai gets up at 6. She washes her face and has breakfast.",
+  "m": 211,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c164.mp3",
+  "voice": "bella",
+  "text": "She plays the piano and she does her homework.",
+  "m": 211,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c165.mp3",
+  "voice": "chris",
+  "text": "The bus leaves at 8.",
+  "m": 126,
+  "worst": 0.74,
+  "bad": []
+ },
+ {
+  "f": "c166.mp3",
+  "voice": "will",
+  "text": "He works in a hospital.",
+  "m": 108,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c167.mp3",
+  "voice": "brian",
+  "text": "My brother studies Japanese.",
+  "m": 101,
+  "worst": 0.81,
+  "bad": []
+ },
+ {
+  "f": "c168.mp3",
+  "voice": "matilda",
+  "text": "My sister loves dancing and she has a dance class on Fridays.",
+  "m": 222,
+  "worst": 0.83,
+  "bad": []
+ },
+ {
+  "f": "c169.mp3",
+  "voice": "liam",
+  "text": "Ken is from Japan. He lives in Hanoi now. He teaches English on Mondays.",
+  "m": 129,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c170.mp3",
+  "voice": "brian",
+  "text": "He doesn't like fish.",
+  "m": 113,
+  "worst": 1.1,
+  "bad": []
+ },
+ {
+  "f": "c171.mp3",
+  "voice": "jessica",
+  "text": "Does she live near here?",
+  "m": 281,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c172.mp3",
+  "voice": "bella",
+  "text": "Yes, she does.",
+  "m": 327,
+  "worst": 0.59,
+  "bad": []
+ },
+ {
+  "f": "c173.mp3",
+  "voice": "liam",
+  "text": "Where does your mum work?",
+  "m": 200,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c174.mp3",
+  "voice": "jessica",
+  "text": "She doesn't like milk.",
+  "m": 198,
+  "worst": 0.54,
+  "bad": []
+ },
+ {
+  "f": "c175.mp3",
+  "voice": "chris",
+  "text": "Does your brother play games?",
+  "m": 132,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c176.mp3",
+  "voice": "brian",
+  "text": "He doesn't watch TV.",
+  "m": 92,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c177.mp3",
+  "voice": "liam",
+  "text": "Yes, he does. No, they don't. Yes, she is. No, it can't.",
+  "m": 131,
+  "worst": 1.67,
+  "bad": [
+   "No, it can't. 1.67"
+  ]
+ },
+ {
+  "f": "c178.mp3",
+  "voice": "brian",
+  "text": "My dad doesn't drink coffee. He drinks tea. Does he drink milk? No, he doesn't.",
+  "m": 98,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c179.mp3",
+  "voice": "eric",
+  "text": "Tom doesn't play the guitar.",
+  "m": 143,
+  "worst": 0.88,
+  "bad": []
+ },
+ {
+  "f": "c180.mp3",
+  "voice": "jessica",
+  "text": "Does she go to school by bike?",
+  "m": 254,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c181.mp3",
+  "voice": "matilda",
+  "text": "My sister doesn't like fish.",
+  "m": 178,
+  "worst": 1.1,
+  "bad": []
+ },
+ {
+  "f": "c182.mp3",
+  "voice": "will",
+  "text": "Does your cat like milk? Yes, it does.",
+  "m": 110,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c183.mp3",
+  "voice": "will",
+  "text": "What time does Mai get up? She gets up at 6:30. She doesn't have breakfast at home.",
+  "m": 115,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c184.mp3",
+  "voice": "teddy",
+  "text": "I always get up at 6.",
+  "m": 372,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c185.mp3",
+  "voice": "sarah",
+  "text": "She usually walks to school.",
+  "m": 184,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c186.mp3",
+  "voice": "brian",
+  "text": "He is never late.",
+  "m": 138,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c187.mp3",
+  "voice": "eric",
+  "text": "How often does she swim?",
+  "m": 167,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c188.mp3",
+  "voice": "sarah",
+  "text": "Three times a week.",
+  "m": 188,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c189.mp3",
+  "voice": "cherry",
+  "text": "I never eat fish.",
+  "m": 421,
+  "worst": 0.72,
+  "bad": []
+ },
+ {
+  "f": "c190.mp3",
+  "voice": "eric",
+  "text": "Always. Usually. Often. Sometimes. Never.",
+  "m": 132,
+  "worst": 0.82,
+  "bad": []
+ },
+ {
+  "f": "c191.mp3",
+  "voice": "matilda",
+  "text": "She always goes to school by bus.",
+  "m": 239,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c192.mp3",
+  "voice": "brian",
+  "text": "He is often late.",
+  "m": 115,
+  "worst": 0.66,
+  "bad": []
+ },
+ {
+  "f": "c193.mp3",
+  "voice": "matilda",
+  "text": "Twice a week.",
+  "m": 258,
+  "worst": 0.6,
+  "bad": []
+ },
+ {
+  "f": "c194.mp3",
+  "voice": "laura",
+  "text": "I often read before bed.",
+  "m": 213,
+  "worst": 1.1,
+  "bad": []
+ },
+ {
+  "f": "c195.mp3",
+  "voice": "bella",
+  "text": "She is always happy.",
+  "m": 262,
+  "worst": 0.8,
+  "bad": []
+ },
+ {
+  "f": "c196.mp3",
+  "voice": "laura",
+  "text": "They sometimes play tennis.",
+  "m": 271,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c197.mp3",
+  "voice": "eric",
+  "text": "My dad always drinks coffee. My mum is never late.",
+  "m": 131,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c198.mp3",
+  "voice": "teddy",
+  "text": "I usually walk to school.",
+  "m": 302,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c199.mp3",
+  "voice": "liam",
+  "text": "My brother never does homework and he is always late.",
+  "m": 123,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c200.mp3",
+  "voice": "matilda",
+  "text": "How often does Lan go swimming? She usually goes on Saturdays. She can swim very fast!",
+  "m": 225,
+  "worst": 1.18,
+  "bad": []
+ },
+ {
+  "f": "c202.mp3",
+  "voice": "laura",
+  "text": "She has two brothers.",
+  "m": 178,
+  "worst": 0.69,
+  "bad": []
+ },
+ {
+  "f": "c203.mp3",
+  "voice": "laura",
+  "text": "We don't have a car.",
+  "m": 258,
+  "worst": 0.88,
+  "bad": []
+ },
+ {
+  "f": "c204.mp3",
+  "voice": "brian",
+  "text": "He doesn't have a bike.",
+  "m": 128,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c205.mp3",
+  "voice": "bella",
+  "text": "Do you have a pet?",
+  "m": 320,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c206.mp3",
+  "voice": "laura",
+  "text": "Does Mai have a phone?",
+  "m": 193,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c207.mp3",
+  "voice": "matilda",
+  "text": "No, she doesn't.",
+  "m": 193,
+  "worst": 1.5,
+  "bad": [
+   "No, she doesn't. 1.5"
+  ]
+ },
+ {
+  "f": "c208.mp3",
+  "voice": "will",
+  "text": "My brother has a new bike.",
+  "m": 109,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c209.mp3",
+  "voice": "teddy",
+  "text": "We have a big garden.",
+  "m": 250,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c210.mp3",
+  "voice": "sarah",
+  "text": "She doesn't have a pet.",
+  "m": 198,
+  "worst": 0.88,
+  "bad": []
+ },
+ {
+  "f": "c211.mp3",
+  "voice": "brian",
+  "text": "Does Tom have a computer?",
+  "m": 160,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c212.mp3",
+  "voice": "teddy",
+  "text": "I have a dog. I don't have a cat. My sister has a bird.",
+  "m": 258,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c213.mp3",
+  "voice": "liam",
+  "text": "He doesn't have a camera.",
+  "m": 131,
+  "worst": 1.23,
+  "bad": [
+   "He doesn't have a camera. 1.23"
+  ]
+ },
+ {
+  "f": "c214.mp3",
+  "voice": "laura",
+  "text": "Do they have a car?",
+  "m": 242,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c215.mp3",
+  "voice": "sarah",
+  "text": "Does she have a guitar?",
+  "m": 225,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c216.mp3",
+  "voice": "brian",
+  "text": "My dad has two bikes.",
+  "m": 139,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c217.mp3",
+  "voice": "eric",
+  "text": "My friend Anna has two brothers. Their names are Max and Leo.",
+  "m": 152,
+  "worst": 0.81,
+  "bad": []
+ },
+ {
+  "f": "c218.mp3",
+  "voice": "chris",
+  "text": "Do you have a phone? Yes. My phone is on the table, next to the lamp.",
+  "m": 105,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c219.mp3",
+  "voice": "jessica",
+  "text": "Hi!",
+  "m": 208,
+  "worst": 0.79,
+  "bad": []
+ },
+ {
+  "f": "c220.mp3",
+  "voice": "jessica",
+  "text": "I'm Vy.",
+  "m": 190,
+  "worst": 0.84,
+  "bad": []
+ },
+ {
+  "f": "c221.mp3",
+  "voice": "jessica",
+  "text": "I'm Lan.",
+  "m": 172,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c222.mp3",
+  "voice": "jessica",
+  "text": "I'm Minh.",
+  "m": 182,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c223.mp3",
+  "voice": "jessica",
+  "text": "I'm 12 years old.",
+  "m": 203,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c224.mp3",
+  "voice": "jessica",
+  "text": "I'm 13 years old.",
+  "m": 246,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c225.mp3",
+  "voice": "jessica",
+  "text": "I'm 14 years old.",
+  "m": 211,
+  "worst": 0.8,
+  "bad": []
+ },
+ {
+  "f": "c226.mp3",
+  "voice": "jessica",
+  "text": "I'm 15 years old.",
+  "m": 232,
+  "worst": 0.72,
+  "bad": []
+ },
+ {
+  "f": "c227.mp3",
+  "voice": "jessica",
+  "text": "I'm a student.",
+  "m": 235,
+  "worst": 0.71,
+  "bad": []
+ },
+ {
+  "f": "c228.mp3",
+  "voice": "jessica",
+  "text": "I'm a singer.",
+  "m": 172,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c229.mp3",
+  "voice": "jessica",
+  "text": "I'm a swimmer.",
+  "m": 154,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c230.mp3",
+  "voice": "liam",
+  "text": "I'm from Vietnam.",
+  "m": 118,
+  "worst": 0.81,
+  "bad": []
+ },
+ {
+  "f": "c231.mp3",
+  "voice": "liam",
+  "text": "I'm from Japan.",
+  "m": 203,
+  "worst": 0.72,
+  "bad": []
+ },
+ {
+  "f": "c232.mp3",
+  "voice": "liam",
+  "text": "I'm from France.",
+  "m": 147,
+  "worst": 1.22,
+  "bad": [
+   "I'm from France. 1.22"
+  ]
+ },
+ {
+  "f": "c233.mp3",
+  "voice": "liam",
+  "text": "I'm from Italy.",
+  "m": 178,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c234.mp3",
+  "voice": "liam",
+  "text": "I'm Vietnamese.",
+  "m": 122,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c235.mp3",
+  "voice": "liam",
+  "text": "I'm Japanese.",
+  "m": 122,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c236.mp3",
+  "voice": "liam",
+  "text": "I'm French.",
+  "m": 143,
+  "worst": 1.47,
+  "bad": [
+   "I'm French. 1.47"
+  ]
+ },
+ {
+  "f": "c237.mp3",
+  "voice": "liam",
+  "text": "I'm Italian.",
+  "m": 150,
+  "worst": 0.59,
+  "bad": []
+ },
+ {
+  "f": "c238.mp3",
+  "voice": "liam",
+  "text": "I'm not from China.",
+  "m": 246,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c239.mp3",
+  "voice": "liam",
+  "text": "I'm not from the USA.",
+  "m": 108,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c240.mp3",
+  "voice": "liam",
+  "text": "I'm not from Korea.",
+  "m": 111,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c241.mp3",
+  "voice": "laura",
+  "text": "This is my mother.",
+  "m": 222,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c242.mp3",
+  "voice": "laura",
+  "text": "This is my father.",
+  "m": 219,
+  "worst": 0.77,
+  "bad": []
+ },
+ {
+  "f": "c243.mp3",
+  "voice": "laura",
+  "text": "This is my brother.",
+  "m": 229,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c244.mp3",
+  "voice": "laura",
+  "text": "This is my sister.",
+  "m": 168,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c245.mp3",
+  "voice": "laura",
+  "text": "Her name is Lan.",
+  "m": 172,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c246.mp3",
+  "voice": "laura",
+  "text": "His name is Hùng.",
+  "m": 203,
+  "worst": 0.7,
+  "bad": []
+ },
+ {
+  "f": "c247.mp3",
+  "voice": "laura",
+  "text": "His name is Nam.",
+  "m": 193,
+  "worst": 0.79,
+  "bad": []
+ },
+ {
+  "f": "c248.mp3",
+  "voice": "laura",
+  "text": "Her name is Mai.",
+  "m": 229,
+  "worst": 0.74,
+  "bad": []
+ },
+ {
+  "f": "c249.mp3",
+  "voice": "laura",
+  "text": "She's 8 years old.",
+  "m": 276,
+  "worst": 0.71,
+  "bad": []
+ },
+ {
+  "f": "c250.mp3",
+  "voice": "laura",
+  "text": "She's 16 years old.",
+  "m": 216,
+  "worst": 0.74,
+  "bad": []
+ },
+ {
+  "f": "c251.mp3",
+  "voice": "laura",
+  "text": "She's 40 years old.",
+  "m": 267,
+  "worst": 1.03,
+  "bad": []
+ },
+ {
+  "f": "c252.mp3",
+  "voice": "laura",
+  "text": "She's 45 years old.",
+  "m": 222,
+  "worst": 1.07,
+  "bad": []
+ },
+ {
+  "f": "c253.mp3",
+  "voice": "laura",
+  "text": "He's 8 years old.",
+  "m": 262,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c254.mp3",
+  "voice": "laura",
+  "text": "He's 16 years old.",
+  "m": 180,
+  "worst": 0.83,
+  "bad": []
+ },
+ {
+  "f": "c255.mp3",
+  "voice": "laura",
+  "text": "He's 40 years old.",
+  "m": 229,
+  "worst": 0.71,
+  "bad": []
+ },
+ {
+  "f": "c256.mp3",
+  "voice": "laura",
+  "text": "He's 45 years old.",
+  "m": 254,
+  "worst": 0.89,
+  "bad": []
+ },
+ {
+  "f": "c257.mp3",
+  "voice": "teddy",
+  "text": "This is my bag.",
+  "m": 314,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c258.mp3",
+  "voice": "teddy",
+  "text": "These are my books.",
+  "m": 314,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c259.mp3",
+  "voice": "teddy",
+  "text": "That is my phone.",
+  "m": 327,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c260.mp3",
+  "voice": "teddy",
+  "text": "Those are my shoes.",
+  "m": 291,
+  "worst": 0.88,
+  "bad": []
+ },
+ {
+  "f": "c261.mp3",
+  "voice": "teddy",
+  "text": "It is new.",
+  "m": 267,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c262.mp3",
+  "voice": "teddy",
+  "text": "It is big.",
+  "m": 286,
+  "worst": 0.76,
+  "bad": []
+ },
+ {
+  "f": "c263.mp3",
+  "voice": "teddy",
+  "text": "It is old.",
+  "m": 198,
+  "worst": 0.63,
+  "bad": []
+ },
+ {
+  "f": "c264.mp3",
+  "voice": "teddy",
+  "text": "It is nice.",
+  "m": 296,
+  "worst": 0.89,
+  "bad": []
+ },
+ {
+  "f": "c265.mp3",
+  "voice": "teddy",
+  "text": "They are new.",
+  "m": 250,
+  "worst": 0.63,
+  "bad": []
+ },
+ {
+  "f": "c266.mp3",
+  "voice": "teddy",
+  "text": "They are big.",
+  "m": 262,
+  "worst": 0.8,
+  "bad": []
+ },
+ {
+  "f": "c267.mp3",
+  "voice": "teddy",
+  "text": "They are old.",
+  "m": 235,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c268.mp3",
+  "voice": "teddy",
+  "text": "They are nice.",
+  "m": 333,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c269.mp3",
+  "voice": "sarah",
+  "text": "In my room, there is a bed.",
+  "m": 232,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c270.mp3",
+  "voice": "sarah",
+  "text": "In my room, there is a desk.",
+  "m": 193,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c271.mp3",
+  "voice": "sarah",
+  "text": "In my room, there are two chairs.",
+  "m": 186,
+  "worst": 0.64,
+  "bad": []
+ },
+ {
+  "f": "c272.mp3",
+  "voice": "sarah",
+  "text": "In my room, there are some posters.",
+  "m": 213,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c273.mp3",
+  "voice": "sarah",
+  "text": "There isn't a TV.",
+  "m": 195,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c274.mp3",
+  "voice": "sarah",
+  "text": "There aren't any plants.",
+  "m": 222,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c275.mp3",
+  "voice": "sarah",
+  "text": "There isn't a sofa.",
+  "m": 239,
+  "worst": 0.91,
+  "bad": []
+ },
+ {
+  "f": "c276.mp3",
+  "voice": "will",
+  "text": "My bag is on the bed.",
+  "m": 129,
+  "worst": 1.05,
+  "bad": []
+ },
+ {
+  "f": "c277.mp3",
+  "voice": "will",
+  "text": "My bag is on the desk.",
+  "m": 93,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c278.mp3",
+  "voice": "will",
+  "text": "My bag is on the sofa.",
+  "m": 106,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c279.mp3",
+  "voice": "will",
+  "text": "My bag is on the door.",
+  "m": 94,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c280.mp3",
+  "voice": "will",
+  "text": "My bag is under the bed.",
+  "m": 110,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c281.mp3",
+  "voice": "will",
+  "text": "My bag is under the desk.",
+  "m": 97,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c282.mp3",
+  "voice": "will",
+  "text": "My bag is under the sofa.",
+  "m": 120,
+  "worst": 0.83,
+  "bad": []
+ },
+ {
+  "f": "c283.mp3",
+  "voice": "will",
+  "text": "My bag is under the door.",
+  "m": 105,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c284.mp3",
+  "voice": "will",
+  "text": "My bag is next to the bed.",
+  "m": 107,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c285.mp3",
+  "voice": "will",
+  "text": "My bag is next to the desk.",
+  "m": 111,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c286.mp3",
+  "voice": "will",
+  "text": "My bag is next to the sofa.",
+  "m": 97,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c287.mp3",
+  "voice": "will",
+  "text": "My bag is next to the door.",
+  "m": 101,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c288.mp3",
+  "voice": "will",
+  "text": "My bag is behind the bed.",
+  "m": 99,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c289.mp3",
+  "voice": "will",
+  "text": "My bag is behind the desk.",
+  "m": 103,
+  "worst": 0.73,
+  "bad": []
+ },
+ {
+  "f": "c290.mp3",
+  "voice": "will",
+  "text": "My bag is behind the sofa.",
+  "m": 110,
+  "worst": 0.8,
+  "bad": []
+ },
+ {
+  "f": "c291.mp3",
+  "voice": "will",
+  "text": "My bag is behind the door.",
+  "m": 91,
+  "worst": 0.91,
+  "bad": []
+ },
+ {
+  "f": "c292.mp3",
+  "voice": "will",
+  "text": "My books are on the bed.",
+  "m": 94,
+  "worst": 1.06,
+  "bad": []
+ },
+ {
+  "f": "c293.mp3",
+  "voice": "will",
+  "text": "My books are on the desk.",
+  "m": 99,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c294.mp3",
+  "voice": "will",
+  "text": "My books are on the sofa.",
+  "m": 97,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c295.mp3",
+  "voice": "will",
+  "text": "My books are on the door.",
+  "m": 87,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c296.mp3",
+  "voice": "will",
+  "text": "My books are under the bed.",
+  "m": 101,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c297.mp3",
+  "voice": "will",
+  "text": "My books are under the desk.",
+  "m": 100,
+  "worst": 1.04,
+  "bad": []
+ },
+ {
+  "f": "c298.mp3",
+  "voice": "will",
+  "text": "My books are under the sofa.",
+  "m": 91,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c299.mp3",
+  "voice": "will",
+  "text": "My books are under the door.",
+  "m": 98,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c300.mp3",
+  "voice": "will",
+  "text": "My books are next to the bed.",
+  "m": 112,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c301.mp3",
+  "voice": "will",
+  "text": "My books are next to the desk.",
+  "m": 98,
+  "worst": 1.04,
+  "bad": []
+ },
+ {
+  "f": "c302.mp3",
+  "voice": "will",
+  "text": "My books are next to the sofa.",
+  "m": 98,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c303.mp3",
+  "voice": "will",
+  "text": "My books are next to the door.",
+  "m": 102,
+  "worst": 0.84,
+  "bad": []
+ },
+ {
+  "f": "c304.mp3",
+  "voice": "will",
+  "text": "My books are behind the bed.",
+  "m": 89,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c305.mp3",
+  "voice": "will",
+  "text": "My books are behind the desk.",
+  "m": 113,
+  "worst": 0.65,
+  "bad": []
+ },
+ {
+  "f": "c306.mp3",
+  "voice": "will",
+  "text": "My books are behind the sofa.",
+  "m": 105,
+  "worst": 0.91,
+  "bad": []
+ },
+ {
+  "f": "c307.mp3",
+  "voice": "will",
+  "text": "My books are behind the door.",
+  "m": 102,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c308.mp3",
+  "voice": "will",
+  "text": "The cat is on the bed.",
+  "m": 114,
+  "worst": 0.88,
+  "bad": []
+ },
+ {
+  "f": "c309.mp3",
+  "voice": "will",
+  "text": "The cat is on the desk.",
+  "m": 111,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c310.mp3",
+  "voice": "will",
+  "text": "The cat is on the sofa.",
+  "m": 119,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c311.mp3",
+  "voice": "will",
+  "text": "The cat is on the door.",
+  "m": 130,
+  "worst": 0.65,
+  "bad": []
+ },
+ {
+  "f": "c312.mp3",
+  "voice": "will",
+  "text": "The cat is under the bed.",
+  "m": 97,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c313.mp3",
+  "voice": "will",
+  "text": "The cat is under the desk.",
+  "m": 113,
+  "worst": 0.87,
+  "bad": []
+ },
+ {
+  "f": "c314.mp3",
+  "voice": "will",
+  "text": "The cat is under the sofa.",
+  "m": 121,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c315.mp3",
+  "voice": "will",
+  "text": "The cat is under the door.",
+  "m": 119,
+  "worst": 0.81,
+  "bad": []
+ },
+ {
+  "f": "c316.mp3",
+  "voice": "will",
+  "text": "The cat is next to the bed.",
+  "m": 105,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c317.mp3",
+  "voice": "will",
+  "text": "The cat is next to the desk.",
+  "m": 107,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c318.mp3",
+  "voice": "will",
+  "text": "The cat is next to the sofa.",
+  "m": 118,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c319.mp3",
+  "voice": "will",
+  "text": "The cat is next to the door.",
+  "m": 103,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c320.mp3",
+  "voice": "will",
+  "text": "The cat is behind the bed.",
+  "m": 115,
+  "worst": 0.79,
+  "bad": []
+ },
+ {
+  "f": "c321.mp3",
+  "voice": "will",
+  "text": "The cat is behind the desk.",
+  "m": 98,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c322.mp3",
+  "voice": "will",
+  "text": "The cat is behind the sofa.",
+  "m": 105,
+  "worst": 1.03,
+  "bad": []
+ },
+ {
+  "f": "c323.mp3",
+  "voice": "will",
+  "text": "The cat is behind the door.",
+  "m": 116,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c324.mp3",
+  "voice": "will",
+  "text": "My shoes are on the bed.",
+  "m": 121,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c325.mp3",
+  "voice": "will",
+  "text": "My shoes are on the desk.",
+  "m": 98,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c326.mp3",
+  "voice": "will",
+  "text": "My shoes are on the sofa.",
+  "m": 121,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c327.mp3",
+  "voice": "will",
+  "text": "My shoes are on the door.",
+  "m": 91,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c328.mp3",
+  "voice": "will",
+  "text": "My shoes are under the bed.",
+  "m": 112,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c329.mp3",
+  "voice": "will",
+  "text": "My shoes are under the desk.",
+  "m": 107,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c330.mp3",
+  "voice": "will",
+  "text": "My shoes are under the sofa.",
+  "m": 96,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c331.mp3",
+  "voice": "will",
+  "text": "My shoes are under the door.",
+  "m": 96,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c332.mp3",
+  "voice": "will",
+  "text": "My shoes are next to the bed.",
+  "m": 105,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c333.mp3",
+  "voice": "will",
+  "text": "My shoes are next to the desk.",
+  "m": 128,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c334.mp3",
+  "voice": "will",
+  "text": "My shoes are next to the sofa.",
+  "m": 99,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c335.mp3",
+  "voice": "will",
+  "text": "My shoes are next to the door.",
+  "m": 99,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c336.mp3",
+  "voice": "will",
+  "text": "My shoes are behind the bed.",
+  "m": 97,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c337.mp3",
+  "voice": "will",
+  "text": "My shoes are behind the desk.",
+  "m": 111,
+  "worst": 0.74,
+  "bad": []
+ },
+ {
+  "f": "c338.mp3",
+  "voice": "will",
+  "text": "My shoes are behind the sofa.",
+  "m": 96,
+  "worst": 1.06,
+  "bad": []
+ },
+ {
+  "f": "c339.mp3",
+  "voice": "will",
+  "text": "My shoes are behind the door.",
+  "m": 96,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c340.mp3",
+  "voice": "cherry",
+  "text": "I get up at 6:30.",
+  "m": 308,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c341.mp3",
+  "voice": "cherry",
+  "text": "I get up at 7.",
+  "m": 390,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c342.mp3",
+  "voice": "cherry",
+  "text": "I have breakfast at 6.",
+  "m": 296,
+  "worst": 1.08,
+  "bad": []
+ },
+ {
+  "f": "c343.mp3",
+  "voice": "cherry",
+  "text": "I have breakfast at 6:30.",
+  "m": 308,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c344.mp3",
+  "voice": "cherry",
+  "text": "I have breakfast at 7.",
+  "m": 364,
+  "worst": 0.67,
+  "bad": []
+ },
+ {
+  "f": "c345.mp3",
+  "voice": "cherry",
+  "text": "I go to school at 6.",
+  "m": 410,
+  "worst": 0.79,
+  "bad": []
+ },
+ {
+  "f": "c346.mp3",
+  "voice": "cherry",
+  "text": "I go to school at 6:30.",
+  "m": 390,
+  "worst": 0.69,
+  "bad": []
+ },
+ {
+  "f": "c347.mp3",
+  "voice": "cherry",
+  "text": "I go to school at 7.",
+  "m": 372,
+  "worst": 0.63,
+  "bad": []
+ },
+ {
+  "f": "c348.mp3",
+  "voice": "cherry",
+  "text": "I don't watch TV in the morning.",
+  "m": 308,
+  "worst": 1.12,
+  "bad": []
+ },
+ {
+  "f": "c349.mp3",
+  "voice": "cherry",
+  "text": "I don't play games in the morning.",
+  "m": 333,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c350.mp3",
+  "voice": "cherry",
+  "text": "I don't drink coffee in the morning.",
+  "m": 372,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c351.mp3",
+  "voice": "jessica",
+  "text": "I love swimming.",
+  "m": 186,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c352.mp3",
+  "voice": "jessica",
+  "text": "I love dancing.",
+  "m": 193,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c353.mp3",
+  "voice": "jessica",
+  "text": "I love reading.",
+  "m": 178,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c354.mp3",
+  "voice": "jessica",
+  "text": "I like cooking.",
+  "m": 178,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c355.mp3",
+  "voice": "jessica",
+  "text": "I like drawing.",
+  "m": 168,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c356.mp3",
+  "voice": "jessica",
+  "text": "I like playing games.",
+  "m": 184,
+  "worst": 0.89,
+  "bad": []
+ },
+ {
+  "f": "c357.mp3",
+  "voice": "jessica",
+  "text": "I don't like running.",
+  "m": 168,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c358.mp3",
+  "voice": "jessica",
+  "text": "I don't like getting up early.",
+  "m": 178,
+  "worst": 1.06,
+  "bad": []
+ },
+ {
+  "f": "c359.mp3",
+  "voice": "jessica",
+  "text": "I don't like shopping.",
+  "m": 246,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c360.mp3",
+  "voice": "liam",
+  "text": "I play football on Saturday in the morning.",
+  "m": 184,
+  "worst": 1.24,
+  "bad": [
+   "I play football on Saturday in the morning. 1.24"
+  ]
+ },
+ {
+  "f": "c361.mp3",
+  "voice": "liam",
+  "text": "I play football on Saturday in the afternoon.",
+  "m": 107,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c362.mp3",
+  "voice": "liam",
+  "text": "I play football on Saturday in the evening.",
+  "m": 111,
+  "worst": 1.45,
+  "bad": [
+   "I play football on Saturday in the evening. 1.45"
+  ]
+ },
+ {
+  "f": "c363.mp3",
+  "voice": "liam",
+  "text": "I play football on Sunday in the morning.",
+  "m": 110,
+  "worst": 1.34,
+  "bad": [
+   "I play football on Sunday in the morning. 1.34"
+  ]
+ },
+ {
+  "f": "c364.mp3",
+  "voice": "liam",
+  "text": "I play football on Sunday in the afternoon.",
+  "m": 120,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c365.mp3",
+  "voice": "liam",
+  "text": "I play football on Sunday in the evening.",
+  "m": 113,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c366.mp3",
+  "voice": "liam",
+  "text": "I play football on Friday in the morning.",
+  "m": 154,
+  "worst": 0.74,
+  "bad": []
+ },
+ {
+  "f": "c367.mp3",
+  "voice": "liam",
+  "text": "I play football on Friday in the afternoon.",
+  "m": 168,
+  "worst": 1.14,
+  "bad": []
+ },
+ {
+  "f": "c368.mp3",
+  "voice": "liam",
+  "text": "I play football on Friday in the evening.",
+  "m": 128,
+  "worst": 0.77,
+  "bad": []
+ },
+ {
+  "f": "c369.mp3",
+  "voice": "liam",
+  "text": "I go swimming on Saturday in the morning.",
+  "m": 117,
+  "worst": 1.13,
+  "bad": []
+ },
+ {
+  "f": "c370.mp3",
+  "voice": "liam",
+  "text": "I go swimming on Saturday in the afternoon.",
+  "m": 120,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c371.mp3",
+  "voice": "liam",
+  "text": "I go swimming on Saturday in the evening.",
+  "m": 113,
+  "worst": 1.04,
+  "bad": []
+ },
+ {
+  "f": "c372.mp3",
+  "voice": "liam",
+  "text": "I go swimming on Sunday in the morning.",
+  "m": 165,
+  "worst": 1.2,
+  "bad": []
+ },
+ {
+  "f": "c373.mp3",
+  "voice": "liam",
+  "text": "I go swimming on Sunday in the afternoon.",
+  "m": 139,
+  "worst": 1.07,
+  "bad": []
+ },
+ {
+  "f": "c374.mp3",
+  "voice": "liam",
+  "text": "I go swimming on Sunday in the evening.",
+  "m": 160,
+  "worst": 1.36,
+  "bad": [
+   "I go swimming on Sunday in the evening. 1.36"
+  ]
+ },
+ {
+  "f": "c375.mp3",
+  "voice": "liam",
+  "text": "I go swimming on Friday in the morning.",
+  "m": 142,
+  "worst": 1.07,
+  "bad": []
+ },
+ {
+  "f": "c376.mp3",
+  "voice": "liam",
+  "text": "I go swimming on Friday in the afternoon.",
+  "m": 115,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c377.mp3",
+  "voice": "liam",
+  "text": "I go swimming on Friday in the evening.",
+  "m": 124,
+  "worst": 0.79,
+  "bad": []
+ },
+ {
+  "f": "c378.mp3",
+  "voice": "liam",
+  "text": "I visit my grandma on Saturday in the morning.",
+  "m": 114,
+  "worst": 1.36,
+  "bad": [
+   "I visit my grandma on Saturday in the morning. 1.36"
+  ]
+ },
+ {
+  "f": "c379.mp3",
+  "voice": "liam",
+  "text": "I visit my grandma on Saturday in the afternoon.",
+  "m": 119,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c380.mp3",
+  "voice": "liam",
+  "text": "I visit my grandma on Saturday in the evening.",
+  "m": 126,
+  "worst": 1.09,
+  "bad": []
+ },
+ {
+  "f": "c381.mp3",
+  "voice": "liam",
+  "text": "I visit my grandma on Sunday in the morning.",
+  "m": 144,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c382.mp3",
+  "voice": "liam",
+  "text": "I visit my grandma on Sunday in the afternoon.",
+  "m": 118,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c383.mp3",
+  "voice": "liam",
+  "text": "I visit my grandma on Sunday in the evening.",
+  "m": 116,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c384.mp3",
+  "voice": "liam",
+  "text": "I visit my grandma on Friday in the morning.",
+  "m": 107,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c385.mp3",
+  "voice": "liam",
+  "text": "I visit my grandma on Friday in the afternoon.",
+  "m": 117,
+  "worst": 0.88,
+  "bad": []
+ },
+ {
+  "f": "c386.mp3",
+  "voice": "liam",
+  "text": "I visit my grandma on Friday in the evening.",
+  "m": 125,
+  "worst": 1.06,
+  "bad": []
+ },
+ {
+  "f": "c387.mp3",
+  "voice": "liam",
+  "text": "I go to bed at 9 o'clock.",
+  "m": 139,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c388.mp3",
+  "voice": "liam",
+  "text": "I go to bed at half past nine.",
+  "m": 125,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c389.mp3",
+  "voice": "liam",
+  "text": "I go to bed at 10 o'clock.",
+  "m": 154,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c390.mp3",
+  "voice": "laura",
+  "text": "I can swim.",
+  "m": 198,
+  "worst": 1.14,
+  "bad": []
+ },
+ {
+  "f": "c391.mp3",
+  "voice": "laura",
+  "text": "I can cook.",
+  "m": 239,
+  "worst": 1.13,
+  "bad": []
+ },
+ {
+  "f": "c392.mp3",
+  "voice": "laura",
+  "text": "I can draw.",
+  "m": 250,
+  "worst": 1.05,
+  "bad": []
+ },
+ {
+  "f": "c393.mp3",
+  "voice": "laura",
+  "text": "I can't sing.",
+  "m": 195,
+  "worst": 0.75,
+  "bad": []
+ },
+ {
+  "f": "c394.mp3",
+  "voice": "laura",
+  "text": "I can't dance.",
+  "m": 195,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c395.mp3",
+  "voice": "laura",
+  "text": "I can't ride a horse.",
+  "m": 155,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c396.mp3",
+  "voice": "laura",
+  "text": "My mum can cook very well.",
+  "m": 262,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c397.mp3",
+  "voice": "laura",
+  "text": "My friend can speak English well.",
+  "m": 225,
+  "worst": 0.72,
+  "bad": []
+ },
+ {
+  "f": "c398.mp3",
+  "voice": "laura",
+  "text": "My dog can jump very high.",
+  "m": 180,
+  "worst": 1.23,
+  "bad": [
+   "My dog can jump very high. 1.23"
+  ]
+ },
+ {
+  "f": "c399.mp3",
+  "voice": "will",
+  "text": "My friend Lan gets up at 6.",
+  "m": 129,
+  "worst": 0.77,
+  "bad": []
+ },
+ {
+  "f": "c400.mp3",
+  "voice": "will",
+  "text": "My friend Lan gets up at 6:30.",
+  "m": 123,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c401.mp3",
+  "voice": "will",
+  "text": "My friend Lan gets up at 7.",
+  "m": 116,
+  "worst": 0.85,
+  "bad": []
+ },
+ {
+  "f": "c402.mp3",
+  "voice": "will",
+  "text": "My friend Lan has breakfast at 6.",
+  "m": 101,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c403.mp3",
+  "voice": "will",
+  "text": "My friend Lan has breakfast at 6:30.",
+  "m": 117,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c404.mp3",
+  "voice": "will",
+  "text": "My friend Lan has breakfast at 7.",
+  "m": 113,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c405.mp3",
+  "voice": "will",
+  "text": "My friend Lan goes to school at 6.",
+  "m": 103,
+  "worst": 0.91,
+  "bad": []
+ },
+ {
+  "f": "c406.mp3",
+  "voice": "will",
+  "text": "My friend Lan goes to school at 6:30.",
+  "m": 112,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c407.mp3",
+  "voice": "will",
+  "text": "My friend Lan goes to school at 7.",
+  "m": 107,
+  "worst": 1.05,
+  "bad": []
+ },
+ {
+  "f": "c408.mp3",
+  "voice": "will",
+  "text": "My brother gets up at 6.",
+  "m": 107,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c409.mp3",
+  "voice": "will",
+  "text": "My brother gets up at 6:30.",
+  "m": 117,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c410.mp3",
+  "voice": "will",
+  "text": "My brother gets up at 7.",
+  "m": 127,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c411.mp3",
+  "voice": "will",
+  "text": "My brother has breakfast at 6.",
+  "m": 133,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c412.mp3",
+  "voice": "will",
+  "text": "My brother has breakfast at 6:30.",
+  "m": 119,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c413.mp3",
+  "voice": "will",
+  "text": "My brother has breakfast at 7.",
+  "m": 113,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c414.mp3",
+  "voice": "will",
+  "text": "My brother goes to school at 6.",
+  "m": 98,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c415.mp3",
+  "voice": "will",
+  "text": "My brother goes to school at 6:30.",
+  "m": 118,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c416.mp3",
+  "voice": "will",
+  "text": "My brother goes to school at 7.",
+  "m": 114,
+  "worst": 0.91,
+  "bad": []
+ },
+ {
+  "f": "c417.mp3",
+  "voice": "will",
+  "text": "My dad gets up at 6.",
+  "m": 105,
+  "worst": 1.01,
+  "bad": []
+ },
+ {
+  "f": "c418.mp3",
+  "voice": "will",
+  "text": "My dad gets up at 6:30.",
+  "m": 115,
+  "worst": 1.09,
+  "bad": []
+ },
+ {
+  "f": "c419.mp3",
+  "voice": "will",
+  "text": "My dad gets up at 7.",
+  "m": 126,
+  "worst": 1.14,
+  "bad": []
+ },
+ {
+  "f": "c420.mp3",
+  "voice": "will",
+  "text": "My dad has breakfast at 6.",
+  "m": 114,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c421.mp3",
+  "voice": "will",
+  "text": "My dad has breakfast at 6:30.",
+  "m": 105,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c422.mp3",
+  "voice": "will",
+  "text": "My dad has breakfast at 7.",
+  "m": 111,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c423.mp3",
+  "voice": "will",
+  "text": "My dad goes to school at 6.",
+  "m": 116,
+  "worst": 0.94,
+  "bad": []
+ },
+ {
+  "f": "c424.mp3",
+  "voice": "will",
+  "text": "My dad goes to school at 6:30.",
+  "m": 119,
+  "worst": 1.21,
+  "bad": []
+ },
+ {
+  "f": "c425.mp3",
+  "voice": "will",
+  "text": "My dad goes to school at 7.",
+  "m": 116,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c426.mp3",
+  "voice": "will",
+  "text": "She watches TV in the evening.",
+  "m": 102,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c427.mp3",
+  "voice": "will",
+  "text": "She does homework in the evening.",
+  "m": 110,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c428.mp3",
+  "voice": "will",
+  "text": "She reads books in the evening.",
+  "m": 97,
+  "worst": 0.95,
+  "bad": []
+ },
+ {
+  "f": "c429.mp3",
+  "voice": "will",
+  "text": "He watches TV in the evening.",
+  "m": 110,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c430.mp3",
+  "voice": "will",
+  "text": "He does homework in the evening.",
+  "m": 128,
+  "worst": 0.99,
+  "bad": []
+ },
+ {
+  "f": "c431.mp3",
+  "voice": "will",
+  "text": "He reads books in the evening.",
+  "m": 110,
+  "worst": 1.06,
+  "bad": []
+ },
+ {
+  "f": "c432.mp3",
+  "voice": "sarah",
+  "text": "Does Lan like pizza?",
+  "m": 271,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c433.mp3",
+  "voice": "sarah",
+  "text": "Does Lan play football?",
+  "m": 200,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c434.mp3",
+  "voice": "sarah",
+  "text": "Does Lan watch cartoons?",
+  "m": 213,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c435.mp3",
+  "voice": "sarah",
+  "text": "Does your brother like pizza?",
+  "m": 180,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c436.mp3",
+  "voice": "sarah",
+  "text": "Does your brother play football?",
+  "m": 258,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c437.mp3",
+  "voice": "sarah",
+  "text": "Does your brother watch cartoons?",
+  "m": 302,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c438.mp3",
+  "voice": "sarah",
+  "text": "Does Tom like pizza?",
+  "m": 203,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c439.mp3",
+  "voice": "sarah",
+  "text": "Does Tom play football?",
+  "m": 271,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c440.mp3",
+  "voice": "sarah",
+  "text": "Does Tom watch cartoons?",
+  "m": 291,
+  "worst": 0,
+  "bad": []
+ },
+ {
+  "f": "c441.mp3",
+  "voice": "sarah",
+  "text": "Yes, she does.",
+  "m": 296,
+  "worst": 1.58,
+  "bad": [
+   "Yes, she does. 1.58"
+  ]
+ },
+ {
+  "f": "c442.mp3",
+  "voice": "sarah",
+  "text": "Yes, he does.",
+  "m": 188,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c443.mp3",
+  "voice": "sarah",
+  "text": "she likes pizza every day.",
+  "m": 211,
+  "worst": 1.22,
+  "bad": [
+   "she likes pizza every day. 1.22"
+  ]
+ },
+ {
+  "f": "c444.mp3",
+  "voice": "sarah",
+  "text": "she plays football every day.",
+  "m": 180,
+  "worst": 1.04,
+  "bad": []
+ },
+ {
+  "f": "c445.mp3",
+  "voice": "sarah",
+  "text": "she watches cartoons every day.",
+  "m": 211,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c446.mp3",
+  "voice": "sarah",
+  "text": "he likes pizza every day.",
+  "m": 203,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c447.mp3",
+  "voice": "sarah",
+  "text": "he plays football every day.",
+  "m": 276,
+  "worst": 1.05,
+  "bad": []
+ },
+ {
+  "f": "c448.mp3",
+  "voice": "sarah",
+  "text": "he watches cartoons every day.",
+  "m": 200,
+  "worst": 0.89,
+  "bad": []
+ },
+ {
+  "f": "c449.mp3",
+  "voice": "sarah",
+  "text": "But she doesn't like fish.",
+  "m": 213,
+  "worst": 0.86,
+  "bad": []
+ },
+ {
+  "f": "c450.mp3",
+  "voice": "sarah",
+  "text": "But she doesn't play tennis.",
+  "m": 327,
+  "worst": 0.64,
+  "bad": []
+ },
+ {
+  "f": "c451.mp3",
+  "voice": "sarah",
+  "text": "But she doesn't read comics.",
+  "m": 246,
+  "worst": 0.72,
+  "bad": []
+ },
+ {
+  "f": "c452.mp3",
+  "voice": "sarah",
+  "text": "But he doesn't like fish.",
+  "m": 262,
+  "worst": 0.78,
+  "bad": []
+ },
+ {
+  "f": "c453.mp3",
+  "voice": "sarah",
+  "text": "But he doesn't play tennis.",
+  "m": 190,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c454.mp3",
+  "voice": "sarah",
+  "text": "But he doesn't read comics.",
+  "m": 276,
+  "worst": 0.62,
+  "bad": []
+ },
+ {
+  "f": "c455.mp3",
+  "voice": "cherry",
+  "text": "I always get up early.",
+  "m": 457,
+  "worst": 0.63,
+  "bad": []
+ },
+ {
+  "f": "c456.mp3",
+  "voice": "cherry",
+  "text": "I always walk to school.",
+  "m": 400,
+  "worst": 1,
+  "bad": []
+ },
+ {
+  "f": "c457.mp3",
+  "voice": "cherry",
+  "text": "I always eat vegetables.",
+  "m": 390,
+  "worst": 0.72,
+  "bad": []
+ },
+ {
+  "f": "c458.mp3",
+  "voice": "cherry",
+  "text": "I usually get up early.",
+  "m": 348,
+  "worst": 0.77,
+  "bad": []
+ },
+ {
+  "f": "c459.mp3",
+  "voice": "cherry",
+  "text": "I usually walk to school.",
+  "m": 340,
+  "worst": 1.18,
+  "bad": []
+ },
+ {
+  "f": "c460.mp3",
+  "voice": "cherry",
+  "text": "I usually eat vegetables.",
+  "m": 308,
+  "worst": 0.76,
+  "bad": []
+ },
+ {
+  "f": "c461.mp3",
+  "voice": "cherry",
+  "text": "I sometimes get up early.",
+  "m": 348,
+  "worst": 0.77,
+  "bad": []
+ },
+ {
+  "f": "c462.mp3",
+  "voice": "cherry",
+  "text": "I sometimes walk to school.",
+  "m": 390,
+  "worst": 0.98,
+  "bad": []
+ },
+ {
+  "f": "c463.mp3",
+  "voice": "cherry",
+  "text": "I sometimes eat vegetables.",
+  "m": 364,
+  "worst": 0.58,
+  "bad": []
+ },
+ {
+  "f": "c464.mp3",
+  "voice": "cherry",
+  "text": "I never get up early.",
+  "m": 340,
+  "worst": 1.16,
+  "bad": []
+ },
+ {
+  "f": "c465.mp3",
+  "voice": "cherry",
+  "text": "I never walk to school.",
+  "m": 390,
+  "worst": 0.96,
+  "bad": []
+ },
+ {
+  "f": "c466.mp3",
+  "voice": "cherry",
+  "text": "I never eat vegetables.",
+  "m": 327,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c467.mp3",
+  "voice": "cherry",
+  "text": "My mum always drinks coffee.",
+  "m": 364,
+  "worst": 0.67,
+  "bad": []
+ },
+ {
+  "f": "c468.mp3",
+  "voice": "cherry",
+  "text": "My mum often drinks coffee.",
+  "m": 302,
+  "worst": 1.54,
+  "bad": [
+   "My mum often drinks coffee. 1.54"
+  ]
+ },
+ {
+  "f": "c469.mp3",
+  "voice": "cherry",
+  "text": "My mum never drinks coffee.",
+  "m": 254,
+  "worst": 1.1,
+  "bad": []
+ },
+ {
+  "f": "c470.mp3",
+  "voice": "cherry",
+  "text": "My brother always plays games.",
+  "m": 308,
+  "worst": 1.14,
+  "bad": []
+ },
+ {
+  "f": "c471.mp3",
+  "voice": "cherry",
+  "text": "My brother often plays games.",
+  "m": 400,
+  "worst": 0.68,
+  "bad": []
+ },
+ {
+  "f": "c472.mp3",
+  "voice": "cherry",
+  "text": "My brother never plays games.",
+  "m": 356,
+  "worst": 0.66,
+  "bad": []
+ },
+ {
+  "f": "c473.mp3",
+  "voice": "cherry",
+  "text": "My dog always sleeps on the sofa.",
+  "m": 296,
+  "worst": 0.9,
+  "bad": []
+ },
+ {
+  "f": "c474.mp3",
+  "voice": "cherry",
+  "text": "My dog often sleeps on the sofa.",
+  "m": 348,
+  "worst": 0.64,
+  "bad": []
+ },
+ {
+  "f": "c475.mp3",
+  "voice": "cherry",
+  "text": "My dog never sleeps on the sofa.",
+  "m": 372,
+  "worst": 0.82,
+  "bad": []
+ },
+ {
+  "f": "c476.mp3",
+  "voice": "teddy",
+  "text": "I have a cat.",
+  "m": 254,
+  "worst": 0.71,
+  "bad": []
+ },
+ {
+  "f": "c477.mp3",
+  "voice": "teddy",
+  "text": "I have a bike.",
+  "m": 276,
+  "worst": 0.67,
+  "bad": []
+ },
+ {
+  "f": "c478.mp3",
+  "voice": "teddy",
+  "text": "I have two brothers.",
+  "m": 308,
+  "worst": 0.92,
+  "bad": []
+ },
+ {
+  "f": "c479.mp3",
+  "voice": "teddy",
+  "text": "My sister has a phone.",
+  "m": 333,
+  "worst": 0.93,
+  "bad": []
+ },
+ {
+  "f": "c480.mp3",
+  "voice": "teddy",
+  "text": "My brother has a guitar.",
+  "m": 340,
+  "worst": 0.97,
+  "bad": []
+ },
+ {
+  "f": "c481.mp3",
+  "voice": "teddy",
+  "text": "My friend has a dog.",
+  "m": 302,
+  "worst": 0.81,
+  "bad": []
+ },
+ {
+  "f": "c482.mp3",
+  "voice": "teddy",
+  "text": "We don't have a car.",
+  "m": 356,
+  "worst": 0.88,
+  "bad": []
+ },
+ {
+  "f": "c483.mp3",
+  "voice": "teddy",
+  "text": "We don't have a garden.",
+  "m": 320,
+  "worst": 1.02,
+  "bad": []
+ },
+ {
+  "f": "c484.mp3",
+  "voice": "teddy",
+  "text": "We don't have a TV.",
+  "m": 302,
+  "worst": 0.97,
+  "bad": []
+ }
+]
