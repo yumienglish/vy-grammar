@@ -509,7 +509,7 @@ function openLesson(id,resume){
   L=LESSONS.find(x=>x.id===id);if(!L)return;
   cardsBack=null;speakOnly=false;
   if(resume&&SAVE.prog&&SAVE.prog.id===id){qi=SAVE.prog.qi;res=SAVE.prog.res||[];streak=SAVE.prog.streak||0;if(qi>=12){startSpeak();return;}view=(qi===5||qi===10||qi===0)?'intro':'q';if(view==='q')initQ();render();window.scrollTo(0,0);return;}
-  qi=0;res=[];streak=0;SAVE.prog=null;persist();view='cards';render();window.scrollTo(0,0);
+  qi=0;res=[];streak=0;view='cards';render();window.scrollTo(0,0);
 }
 const ACT={
   sound(){SAVE.sound=!SAVE.sound;persist();if(!SAVE.sound)hush();if(view==='speak'){const b=document.querySelector('[data-act="sound"]');if(b)b.outerHTML=soundBtn();}else render();},
@@ -519,7 +519,7 @@ const ACT={
   cstart(){view='intro';render();window.scrollTo(0,0);},
   'cards-open'(){if(REC){REC.discard=true;recStop();}cardsBack=view;view='cards';render();window.scrollTo(0,0);},
   'cards-close'(){view=cardsBack||'q';cardsBack=null;render();},
-  go(){initQ();view='q';render();window.scrollTo(0,0);},
+  go(){if(qi===0&&!res.length&&SAVE.prog&&SAVE.prog.id!==L.id){SAVE.prog=null;persist();}initQ();view='q';render();window.scrollTo(0,0);},
   say(b){if(!REC)say(b.dataset.t,false);},
   sayslow(b){if(!REC)say(b.dataset.t,true);},
   opt(b){const i=+b.dataset.i,q=Q.q;if(Q.first==null)Q.first=q.o[i];if(i===q.a)finish();else{Q.wrongOpts.push(i);fail();}},
