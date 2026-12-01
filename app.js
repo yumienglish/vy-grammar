@@ -83,12 +83,30 @@ function pickVoice(){try{
   VOICE=pool.find(v=>FEM.test(v.name+' '+(v.voiceURI||'')))||pool.find(v=>!MAL.test(vid(v)))||pool[0]||null;
 }catch(e){}}
 if('speechSynthesis' in window){pickVoice();try{speechSynthesis.onvoiceschanged=pickVoice;}catch(e){}}
+/* ElevenLabs clips (tts.js + audio/*.mp3); the browser voice is only a fallback for sentences without a clip */
+const AU=(()=>{try{return new Audio();}catch(e){return null;}})();let AUQ=null;
+function ttsFiles(text){
+  const t=String(text||'').trim();if(!t)return null;
+  if(typeof TTS!=='undefined'&&TTS[t])return TTS[t];
+  if(typeof TTS_SP!=='undefined'&&L){const ss=t.split(/(?<=[.!?])\s+/),out=[];
+    for(const s of ss){const f=TTS_SP[L.id+'|'+s.trim()];if(!f)return null;out.push(f);}return out;}
+  return null;
+}
+function playClips(files,slow){
+  if(!AU)return false;hush();const run={};AUQ=run;let i=0;
+  const next=()=>{if(AUQ!==run||i>=files.length)return;AU.src='audio/'+files[i++]+'.mp3';
+    try{AU.preservesPitch=true;AU.webkitPreservesPitch=true;}catch(e){}AU.defaultPlaybackRate=AU.playbackRate=slow?.7:1;
+    const p=AU.play();if(p&&p.catch)p.catch(()=>{});};
+  AU.onended=()=>{if(AUQ===run&&i<files.length)setTimeout(next,slow?400:250);};
+  next();return true;
+}
 function say(text,slow){
+  const f=ttsFiles(text);if(f&&playClips(f,slow))return;
   try{if(!('speechSynthesis' in window)||!text)return;const ss=speechSynthesis;if(ss.speaking||ss.pending)ss.cancel();try{ss.resume();}catch(e){}const u=new SpeechSynthesisUtterance(text);u.lang=VOICE?VOICE.lang:'en-US';if(VOICE)u.voice=VOICE;
   u.pitch=VOICE&&MAL.test(vid(VOICE))?1.4:1.08;u.rate=slow?.6:.9;speechSynthesis.speak(u);}catch(e){}
 }
 function autoSay(text){if(SAVE.sound)say(text);}
-function hush(){try{speechSynthesis.cancel();}catch(e){}}
+function hush(){AUQ=null;try{if(AU)AU.pause();}catch(e){}try{speechSynthesis.cancel();}catch(e){}}
 
 /* ---------- state ---------- */
 let view='home',L=null,cardsBack=null,qi=0,res=[],streak=0,Q=null,spIdx=null,own='',speakOnly=false,saveWarn=false;
